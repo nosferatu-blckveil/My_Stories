@@ -3,112 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07120c" />
     <link rel="stylesheet" href="../../css/style.css" />
-    <title>Streamers</title>
+    <title>Streamers | My Stories</title>
   </head>
   <body>
-    <h1>Streamers</h1>
-
-    <!-- MAIN STORY LAYOUT -->
-    <section class="story-layout">
-      <!-- LEFT: story content -->
-      <div class="story-main">
-        <img
-          src="assets/gallery/cover.jpg"
-          alt="Streamers cover"
-          class="story-cover"
-        />
-
-        <blockquote class="story-scripture">
-          A story about streamers, silence, noise, and the spaces in between.
-        </blockquote>
-
-        <a href="scenes.html" class="nav-button">Read scenes</a>
-      </div>
-
-      <!-- RIGHT: guide + characters -->
-      <aside class="story-guide">
-        <p class="guide-text">
-          Notes, narration, quick thoughts, emotional guide. This space is
-          allowed to be messy.
-        </p>
-
-        <!-- character cards (reused!) -->
-        <a href="assets/characters/CROWE/index.html" class="character-item">
-          <img
-            src="assets/characters/CROWE/gallery/profilePicture.jpeg"
-            alt="CROWE"
-          />
-          <span>CROWE</span>
-        </a>
-
-        <a href="assets/characters/Frenzy/index.html" class="character-item">
-          <img
-            src="assets/characters/Frenzy/gallery/profilePicture.jpeg"
-            alt="Frenzy"
-          />
-          <span>Frenzy</span>
-        </a>
-        <a href="assets/characters/MADDOX/index.html" class="character-item">
-          <img
-            src="assets/characters/MADDOX/gallery/profilePicture.jpeg"
-            alt="MADDOX"
-          />
-          <span>MADDOX</span>
-        </a>
-
-        <a href="assets/characters/nOir-RunE/index.html" class="character-item">
-          <img
-            src="assets/characters/nOir-RunE/gallery/profilePicture.jpeg"
-            alt="nOir-RunE"
-          />
-          <span>nOir-RunE</span>
-        </a>
-        <a href="assets/characters/PetalPOP/index.html" class="character-item">
-          <img
-            src="assets/characters/PetalPOP/gallery/profilePicture.jpeg"
-            alt="PetalPOP"
-          />
-          <span>PetalPOP</span>
-        </a>
-        <a href="assets/characters/Ping/index.html" class="character-item">
-          <img
-            src="assets/characters/Ping/gallery/profilePicture.jpg"
-            alt="Ping"
-          />
-          <span>Ping</span>
-        </a>
-        <a
-          href="assets/characters/SILENT_LOOP/index.html"
-          class="character-item"
-        >
-          <img
-            src="assets/characters/SILENT_LOOP/gallery/profilePicture.jpeg"
-            alt="SILENT_LOOP"
-          />
-          <span>SILENT_LOOP</span>
-        </a>
-        <a
-          href="assets/characters/CassieBlue/index.html"
-          class="character-item"
-        >
-          <img
-            src="assets/characters/CassieBlue/gallery/profilePicture.jpg"
-            alt="CassieBlue"
-          />
-          <span>CassieBlue</span>
-        </a>
-      </aside>
-    </section>
-
-    <!-- GALLERY -->
-    <section class="story-gallery">
-      <img src="assets/gallery/1.jpg" alt="" />
-      <img src="assets/gallery/2.jpg" alt="" />
-      <img src="assets/gallery/3.jpg" alt="" />
-    </section>
-
-    <a href="../../index.html" class="nav-back"> ← Back to all stories </a>
+    <header class="project-header">
+      <a href="../../index.html" class="nav-back">? Back to the collection</a>
+    </header>
+    <main class="project-page" id="projectPage" data-project-id="Streamers" aria-busy="true">
+      <p class="loading-message" role="status">Loading project?</p>
+    </main>
+    <noscript><p>This page needs JavaScript enabled to display its content.</p></noscript>
+    <script src="../../js/project-page.js" defer></script>
     <script src="../../js/gallery-modal.js" defer></script>
   </body>
 </html>

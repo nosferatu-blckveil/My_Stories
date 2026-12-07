@@ -1,0 +1,1130 @@
+{
+  "projects": [
+    {
+      "id": "The_Purgatory",
+      "title": "The Purgatory",
+      "path": "stories/The_Purgatory/index.html",
+      "cover": "stories/The_Purgatory/assets/gallery/cover.jpg",
+      "description": "A journey through the spaces between what is and what could be.",
+      "category": "Fantasy",
+      "tags": [
+        "journey",
+        "possibility"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A journey through the spaces between what is and what could be.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": {
+          "href": "writing.html",
+          "label": "Read writing"
+        }
+      }
+    },
+    {
+      "id": "Golden_Era",
+      "title": "Golden Era",
+      "path": "stories/Golden_Era/index.html",
+      "cover": "stories/Golden_Era/assets/gallery/cover.jpg",
+      "description": "Oliver and Issak's unforgettable golden era, where football and friendship collide.",
+      "category": "Drama",
+      "tags": [
+        "football",
+        "friendship",
+        "coming-of-age"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "Oliver and Issak's unforgettable golden era, where football and friendship collide.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "Hollow",
+      "title": "Hollow",
+      "path": "stories/Hollow/index.html",
+      "cover": "stories/Hollow/assets/gallery/cover.jpg",
+      "description": "A story about teens.",
+      "category": "Drama",
+      "tags": [
+        "teenagers"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A story about teens.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [
+          {
+            "src": "assets/gallery/3.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/4.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/5.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/6.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/7.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/8.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/9.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/10.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/11.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/12.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/13.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/14.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/15.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/16.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/17.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/18.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/19.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/20.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/21.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/22.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/1.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/23.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/24.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/25.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/27.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/28.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/29.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/30.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/31.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/32.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/33.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/34.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/35.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/36.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/2.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/37.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/38.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/39.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/40.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/41.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/42.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/43.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/44.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/45.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/46.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/47.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/48.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/49.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/50.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/51.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/52.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/53.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/54.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/55.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/56.jpg",
+            "alt": ""
+          }
+        ],
+        "readLink": null
+      }
+    },
+    {
+      "id": "The_Blessed_Ones",
+      "title": "The Blessed Ones",
+      "path": "stories/The_Blessed_Ones/index.html",
+      "cover": "stories/The_Blessed_Ones/assets/gallery/cover.jpg",
+      "description": "A story about the blessed ones.",
+      "category": "Fantasy",
+      "tags": [
+        "the-blessed"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A story about the blessed ones.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "Supernatural",
+      "title": "Supernatural",
+      "path": "stories/Supernatural/index.html",
+      "cover": "stories/Supernatural/assets/gallery/cover.jpg",
+      "description": "A story about the supernatural mysteries hidden in plain sight.",
+      "category": "Supernatural",
+      "tags": [
+        "mystery"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A story about the supernatural mysteries hidden in plain sight.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": {
+          "href": "scenes.html",
+          "label": "Read scenes"
+        }
+      }
+    },
+    {
+      "id": "Skater_Boys",
+      "title": "Skater Boys",
+      "path": "stories/Skater_Boys/index.html",
+      "cover": "stories/Skater_Boys/assets/gallery/cover.jpg",
+      "description": "A story about streamers, silence, noise, and the spaces in between.",
+      "category": "Drama",
+      "tags": [
+        "skating",
+        "teenagers"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A story about streamers, silence, noise, and the spaces in between.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [
+          {
+            "href": "assets/characters/Ren_Hayashi/index.html",
+            "label": "Ren_Hayashi",
+            "image": "assets/characters/Ren_Hayashi/gallery/profilePicture.png",
+            "alt": "Ren_Hayashi"
+          },
+          {
+            "href": "assets/characters/Leo_Andrade/index.html",
+            "label": "Leo_Andrade",
+            "image": "assets/characters/Leo_Andrade/gallery/profilePicture.png",
+            "alt": "Leo_Andrade"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "assets/gallery/1.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/2.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/3.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/4.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/5.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/6.jpg",
+            "alt": ""
+          }
+        ],
+        "readLink": {
+          "href": "scenes.html",
+          "label": "Read scenes"
+        }
+      }
+    },
+    {
+      "id": "Streamers",
+      "title": "Streamers",
+      "path": "stories/Streamers/index.html",
+      "cover": "stories/Streamers/assets/gallery/cover.jpg",
+      "description": "A story about streamers, silence, noise, and the spaces in between.",
+      "category": "Drama",
+      "tags": [
+        "streaming",
+        "silence",
+        "noise"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A story about streamers, silence, noise, and the spaces in between.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [
+          {
+            "href": "assets/characters/CROWE/index.html",
+            "label": "CROWE",
+            "image": "assets/characters/CROWE/gallery/profilePicture.jpeg",
+            "alt": "CROWE"
+          },
+          {
+            "href": "assets/characters/Frenzy/index.html",
+            "label": "Frenzy",
+            "image": "assets/characters/Frenzy/gallery/profilePicture.jpeg",
+            "alt": "Frenzy"
+          },
+          {
+            "href": "assets/characters/MADDOX/index.html",
+            "label": "MADDOX",
+            "image": "assets/characters/MADDOX/gallery/profilePicture.jpeg",
+            "alt": "MADDOX"
+          },
+          {
+            "href": "assets/characters/nOir-RunE/index.html",
+            "label": "nOir-RunE",
+            "image": "assets/characters/nOir-RunE/gallery/profilePicture.jpeg",
+            "alt": "nOir-RunE"
+          },
+          {
+            "href": "assets/characters/PetalPOP/index.html",
+            "label": "PetalPOP",
+            "image": "assets/characters/PetalPOP/gallery/profilePicture.jpeg",
+            "alt": "PetalPOP"
+          },
+          {
+            "href": "assets/characters/Ping/index.html",
+            "label": "Ping",
+            "image": "assets/characters/Ping/gallery/profilePicture.jpg",
+            "alt": "Ping"
+          },
+          {
+            "href": "assets/characters/SILENT_LOOP/index.html",
+            "label": "SILENT_LOOP",
+            "image": "assets/characters/SILENT_LOOP/gallery/profilePicture.jpeg",
+            "alt": "SILENT_LOOP"
+          },
+          {
+            "href": "assets/characters/CassieBlue/index.html",
+            "label": "CassieBlue",
+            "image": "assets/characters/CassieBlue/gallery/profilePicture.jpg",
+            "alt": "CassieBlue"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "assets/gallery/1.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/2.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/3.jpg",
+            "alt": ""
+          }
+        ],
+        "readLink": {
+          "href": "scenes.html",
+          "label": "Read scenes"
+        }
+      }
+    },
+    {
+      "id": "Eve",
+      "title": "Eve",
+      "path": "stories/Eve/index.html",
+      "cover": "stories/Eve/assets/gallery/cover.jpeg",
+      "description": "The story of the murder of Eve Miller",
+      "category": "Mystery",
+      "tags": [
+        "murder",
+        "crime"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpeg",
+        "description": "The story of the murder of Eve Miller",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [
+          {
+            "href": "assets/characters/Eve_Miller/index.html",
+            "label": "Eve_Miller",
+            "image": "assets/characters/Eve_Miller/gallery/profilePicture.png",
+            "alt": "Eve_Miller"
+          },
+          {
+            "href": "assets/characters/Jin_Miller/index.html",
+            "label": "Jin_Miller",
+            "image": "assets/characters/Jin_Miller/gallery/profilePicture.png",
+            "alt": "Jin_Miller"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "assets/gallery/1.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/2.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/3.jpg",
+            "alt": ""
+          }
+        ],
+        "readLink": null
+      }
+    },
+    {
+      "id": "Survivors",
+      "title": "Survivors",
+      "path": "stories/Survivors/index.html",
+      "cover": "stories/Survivors/assets/gallery/cover.jpg",
+      "description": "Setting: 2035, twenty years after a fungal infection devastated the world in 2015.\n\nThe infection spread rapidly through human populations, collapsing governments and transforming infected people into increasingly dangerous creatures. Over the following decades, humanity fractured into military-controlled settlements, independent communities, traveling groups, extremist factions, and people who simply survive from day to day.\n\nThe story begins inside Fort Meridian, a heavily militarized settlement where Elliot Foster, 13, has spent his entire life.\n\nElliot has never experienced the apocalypse himself. To him, the walls, soldiers, rules, ration cards and patrols are simply normal. He's the son of one of the settlement's highest-ranking military officers, so he's grown up with considerably more comfort than most people.\n\nHe's also constantly breaking the rules.\n\nOne day, Elliot sneaks beyond the supervised perimeter. At the same time, a rebel assault begins against Fort Meridian. The fighting draws infected toward the settlement, and Elliot becomes stranded outside the protected area.\n\nHe should have died.\n\nInstead, he is rescued by Nikolai \"Nico\" Volkov, another thirteen-year-old who has spent three years surviving alone after his community was massacred by humans.\n\nThe two boys hide together until the attack ends.\n\nWhen they return to Fort Meridian, they discover that the settlement has been abandoned or destroyed. Elliot's parents are nowhere to be found.\n\nNico intends to leave.\n\nElliot follows him.\n\nNico repeatedly tells him to go away.\n\nElliot refuses.\n\nEventually, Nico gives up.\n\nAnd that is where their story truly begins.\n\nOver the following years, they travel through the remains of the old world, encountering infected, violent survivors, military factions, rebels, settlements, cults and people who demonstrate that humanity can be just as terrifying as the creatures outside the walls.\n\nNico is searching for one thing:\n\nhis little sister, Alina.\n\nElliot, meanwhile, slowly discovers that the boy he followed because he was afraid of being alone has become the closest thing he's ever had to a family.\n\nThe story follows them from childhood into adulthood as they lose people, gain friends, make terrible choices, survive impossible situations and slowly become each other's home.",
+      "category": "Survival",
+      "tags": [
+        "infection",
+        "post-apocalyptic"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "Setting: 2035, twenty years after a fungal infection devastated the world in 2015.\n\nThe infection spread rapidly through human populations, collapsing governments and transforming infected people into increasingly dangerous creatures. Over the following decades, humanity fractured into military-controlled settlements, independent communities, traveling groups, extremist factions, and people who simply survive from day to day.\n\nThe story begins inside Fort Meridian, a heavily militarized settlement where Elliot Foster, 13, has spent his entire life.\n\nElliot has never experienced the apocalypse himself. To him, the walls, soldiers, rules, ration cards and patrols are simply normal. He's the son of one of the settlement's highest-ranking military officers, so he's grown up with considerably more comfort than most people.\n\nHe's also constantly breaking the rules.\n\nOne day, Elliot sneaks beyond the supervised perimeter. At the same time, a rebel assault begins against Fort Meridian. The fighting draws infected toward the settlement, and Elliot becomes stranded outside the protected area.\n\nHe should have died.\n\nInstead, he is rescued by Nikolai \"Nico\" Volkov, another thirteen-year-old who has spent three years surviving alone after his community was massacred by humans.\n\nThe two boys hide together until the attack ends.\n\nWhen they return to Fort Meridian, they discover that the settlement has been abandoned or destroyed. Elliot's parents are nowhere to be found.\n\nNico intends to leave.\n\nElliot follows him.\n\nNico repeatedly tells him to go away.\n\nElliot refuses.\n\nEventually, Nico gives up.\n\nAnd that is where their story truly begins.\n\nOver the following years, they travel through the remains of the old world, encountering infected, violent survivors, military factions, rebels, settlements, cults and people who demonstrate that humanity can be just as terrifying as the creatures outside the walls.\n\nNico is searching for one thing:\n\nhis little sister, Alina.\n\nElliot, meanwhile, slowly discovers that the boy he followed because he was afraid of being alone has become the closest thing he's ever had to a family.\n\nThe story follows them from childhood into adulthood as they lose people, gain friends, make terrible choices, survive impossible situations and slowly become each other's home.",
+        "guide": "Characters",
+        "characters": [
+          {
+            "href": "assets/characters/Elliot/index.html",
+            "label": "Elliot",
+            "image": "assets/characters/Elliot/gallery/profilePicture.png",
+            "alt": "Elliot"
+          },
+          {
+            "href": "assets/characters/Nico/index.html",
+            "label": "Nico",
+            "image": "assets/characters/Nico/gallery/profilePicture.png",
+            "alt": "Nico"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "assets/gallery/1.jpeg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/2.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/3.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/4.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/5.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/6.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/7.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/8.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/9.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/10.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/11.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/12.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/13.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/14.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/15.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/16.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/17.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/18.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/19.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/20.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/21.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/22.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/23.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/24.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/25.jpg",
+            "alt": ""
+          }
+        ],
+        "readLink": {
+          "href": "scenes.html",
+          "label": "Read scenes"
+        }
+      }
+    },
+    {
+      "id": "Sins_of_the_West",
+      "title": "Sins of the West",
+      "path": "stories/Sins_of_the_West/index.html",
+      "cover": "stories/Sins_of_the_West/assets/gallery/cover.jpg",
+      "description": "A story about the sins of the west.",
+      "category": "Western",
+      "tags": [
+        "west",
+        "secrets"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A story about the sins of the west.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [
+          {
+            "src": "assets/gallery/3.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/4.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/5.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/6.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/7.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/8.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/9.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/10.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/11.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/12.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/13.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/14.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/15.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/16.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/17.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/18.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/19.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/20.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/21.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/22.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/1.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/23.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/24.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/25.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/27.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/28.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/29.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/30.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/31.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/32.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/33.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/34.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/35.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/36.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/2.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/37.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/38.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/39.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/40.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/41.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/42.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/43.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/44.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/45.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/46.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/47.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/48.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/49.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/50.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/51.jpg",
+            "alt": ""
+          },
+          {
+            "src": "assets/gallery/52.jpg",
+            "alt": ""
+          }
+        ],
+        "readLink": null
+      }
+    },
+    {
+      "id": "ASTER",
+      "title": "ASTER",
+      "path": "stories/ASTER/index.html",
+      "cover": "stories/ASTER/assets/gallery/cover.jpg",
+      "description": "Two boys with extraordinary powers, trapped in a world of secrets and danger.",
+      "category": "Fantasy",
+      "tags": [
+        "powers",
+        "secrets",
+        "danger"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "Two boys with extraordinary powers, trapped in a world of secrets and danger.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "Big_Brother",
+      "title": "Big Brother",
+      "path": "stories/Big_Brother/index.html",
+      "cover": "stories/Big_Brother/assets/gallery/cover.jpg",
+      "description": "Two boys navigating power, loyalty, and the weight of secrets.",
+      "category": "Drama",
+      "tags": [
+        "power",
+        "loyalty",
+        "secrets"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "Two boys navigating power, loyalty, and the weight of secrets.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "Bound",
+      "title": "Bound",
+      "path": "stories/Bound/index.html",
+      "cover": "stories/Bound/assets/gallery/cover.jpg",
+      "description": "Dead boys detectives investigating the mysteries that bind them together.",
+      "category": "Mystery",
+      "tags": [
+        "detectives",
+        "mystery"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "Dead boys detectives investigating the mysteries that bind them together.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "Herdeiros",
+      "title": "Herdeiros",
+      "path": "stories/Herdeiros/index.html",
+      "cover": "stories/Herdeiros/assets/gallery/cover.jpg",
+      "description": "Dois herdeiros enfrentam o jogo do poder e os segredos de suas famílias.",
+      "category": "Drama",
+      "tags": [
+        "family",
+        "power",
+        "secrets"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "Dois herdeiros enfrentam o jogo do poder e os segredos de suas famílias.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "NightTale",
+      "title": "NightTale",
+      "path": "stories/NightTale/index.html",
+      "cover": "stories/NightTale/assets/gallery/cover.jpg",
+      "description": "Aiden and Noah's story unfolds under the cover of darkness.",
+      "category": "Drama",
+      "tags": [
+        "darkness"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "Aiden and Noah's story unfolds under the cover of darkness.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": {
+          "href": "scenes.html",
+          "label": "Read scenes"
+        }
+      }
+    },
+    {
+      "id": "Reapers",
+      "title": "Reapers",
+      "path": "stories/Reapers/index.html",
+      "cover": "stories/Reapers/assets/gallery/cover.jpg",
+      "description": "A story where death and life collide in unexpected ways.",
+      "category": "Fantasy",
+      "tags": [
+        "life",
+        "death"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A story where death and life collide in unexpected ways.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": {
+          "href": "writing.html",
+          "label": "Read writing"
+        }
+      }
+    },
+    {
+      "id": "Reset",
+      "title": "Reset",
+      "path": "stories/Reset/index.html",
+      "cover": "stories/Reset/assets/gallery/cover.jpg",
+      "description": "Even and Oliver caught in a time loop, searching for the way out.",
+      "category": "Science Fiction",
+      "tags": [
+        "time-loop"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "Even and Oliver caught in a time loop, searching for the way out.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "Starfall",
+      "title": "Starfall",
+      "path": "stories/Starfall/index.html",
+      "cover": "stories/Starfall/assets/gallery/cover.jpg",
+      "description": "The daughter of Doctor Strange and America Chavez discovers her own cosmic destiny.",
+      "category": "Fantasy",
+      "tags": [
+        "cosmic",
+        "destiny"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "The daughter of Doctor Strange and America Chavez discovers her own cosmic destiny.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "St. Aurora",
+      "title": "St. Aurora",
+      "path": "stories/St.%20Aurora/index.html",
+      "cover": "stories/St.%20Aurora/assets/gallery/cover.jpg",
+      "description": "A story about St. Aurora.",
+      "category": "Other",
+      "tags": [],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A story about St. Aurora.",
+        "guide": "",
+        "characters": [],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "Top_10",
+      "title": "Top 10",
+      "path": "stories/Top_10/index.html",
+      "cover": "stories/Top_10/assets/gallery/cover.jpg",
+      "description": "A story about the top 10 most extraordinary moments.",
+      "category": "Other",
+      "tags": [
+        "extraordinary-moments"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A story about the top 10 most extraordinary moments.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": {
+          "href": "scenes.html",
+          "label": "Read scenes"
+        }
+      }
+    },
+    {
+      "id": "Viper Rose",
+      "title": "Viper Rose",
+      "path": "stories/Viper%20Rose/index.html",
+      "cover": "stories/Viper%20Rose/assets/gallery/cover.jpg",
+      "description": "A tale of danger, beauty, and redemption through the rose thorns.",
+      "category": "Drama",
+      "tags": [
+        "danger",
+        "redemption"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A tale of danger, beauty, and redemption through the rose thorns.",
+        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "characters": [],
+        "gallery": [],
+        "readLink": {
+          "href": "scenes.html",
+          "label": "Read scenes"
+        }
+      }
+    },
+    {
+      "id": "True Originals",
+      "title": "True Originals",
+      "path": "stories/True%20Originals/index.html",
+      "cover": "stories/True%20Originals/assets/gallery/cover.jpg",
+      "description": "A story about True Originals.",
+      "category": "Other",
+      "tags": [],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A story about True Originals.",
+        "guide": "",
+        "characters": [],
+        "gallery": [],
+        "readLink": null
+      }
+    }
+  ]
+}

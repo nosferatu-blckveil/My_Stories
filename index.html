@@ -3,31 +3,70 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07120c" />
     <link rel="stylesheet" href="css/style.css" />
-    <title>STORIES</title>
+    <title>My Stories | A creative collection</title>
   </head>
   <body>
     <header class="header">
-      <h1>STORIES</h1>
-      <div class="search-container">
-        <input 
-          type="text" 
-          id="searchInput" 
-          class="search-input" 
-          placeholder="Search stories..." 
-          aria-label="Search stories"
-        />
-        <div class="search-icon">🔍</div>
-      </div>
+      <p class="eyebrow">A creative collection</p>
+      <h1>My Stories</h1>
+      <p class="intro">Explore imagined worlds, characters, and visual details.</p>
     </header>
 
+    <section class="collection-tools" aria-label="Search and filter the collection">
+      <div class="search-container">
+        <label for="searchInput">Search the collection</label>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search by title, category, or tag"
+          autocomplete="off"
+        />
+        <span class="search-hint">Press <kbd>/</kbd> to focus search</span>
+      </div>
+
+      <div class="filter-controls">
+        <label>
+          <span>Category</span>
+          <select id="categoryFilter">
+            <option value="">All categories</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Tag</span>
+          <select id="tagFilter">
+            <option value="">All tags</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Sort by</span>
+          <select id="sortSelect">
+            <option value="featured">Featured order</option>
+            <option value="title-asc">Title: A to Z</option>
+            <option value="title-desc">Title: Z to A</option>
+            <option value="category">Category</option>
+          </select>
+        </label>
+
+        <label class="favorites-filter" for="favoritesOnly">
+          <input type="checkbox" id="favoritesOnly" />
+          <span>Favorites only</span>
+        </label>
+
+        <button class="share-button" id="copyLinkButton" type="button">Copy filtered link</button>
+      </div>
+    </section>
+
     <div class="results-info">
-      <span id="resultCount" class="result-count"></span>
+      <p id="resultCount" class="result-count" aria-live="polite"></p>
+      <p id="statusMessage" class="visually-hidden" role="status" aria-live="polite"></p>
     </div>
 
-    <main class="stories-grid" id="storiesGrid">
-      <!-- Stories will be populated by JavaScript -->
-    </main>
+    <main class="stories-grid" id="storiesGrid" aria-label="Projects"></main>
 
     <script src="js/search.js" defer></script>
   </body>

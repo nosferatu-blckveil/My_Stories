@@ -1,136 +1,116 @@
-document.addEventListener('DOMContentLoaded', function () {
-    let currentImageIndex = 0;
-    let galleryImages = [];
+document.addEventListener('DOMContentLoaded', () => {
+  const gallerySelector = '.story-gallery, .character-gallery';
 
-    function createOverlay() {
-        const overlay = document.createElement('div');
-        overlay.className = 'gallery-modal-overlay';
+  function openGallery(images, index, trigger) {
+    const dialog = document.createElement('dialog');
+    dialog.className = 'gallery-modal-overlay';
+    dialog.setAttribute('aria-label', 'Image gallery');
 
-        const img = document.createElement('img');
-        overlay.appendChild(img);
+    const image = document.createElement('img');
+    image.className = 'gallery-modal-image';
+    image.alt = '';
+    dialog.appendChild(image);
 
-        const close = document.createElement('button');
-        close.className = 'gallery-modal-close';
-        close.setAttribute('aria-label', 'Close');
-        close.innerHTML = '×';
-        document.body.appendChild(close);
+    const closeButton = document.createElement('button');
+    closeButton.className = 'gallery-modal-close';
+    closeButton.type = 'button';
+    closeButton.setAttribute('aria-label', 'Close image gallery');
+    closeButton.textContent = '×';
+    dialog.appendChild(closeButton);
 
-        // Previous button
-        const prevBtn = document.createElement('button');
-        prevBtn.className = 'gallery-modal-nav gallery-modal-prev';
-        prevBtn.setAttribute('aria-label', 'Previous image');
-        prevBtn.innerHTML = '❮';
-        overlay.appendChild(prevBtn);
+    const previousButton = document.createElement('button');
+    previousButton.className = 'gallery-modal-nav gallery-modal-prev';
+    previousButton.type = 'button';
+    previousButton.setAttribute('aria-label', 'Previous image');
+    previousButton.textContent = '‹';
+    dialog.appendChild(previousButton);
 
-        // Next button
-        const nextBtn = document.createElement('button');
-        nextBtn.className = 'gallery-modal-nav gallery-modal-next';
-        nextBtn.setAttribute('aria-label', 'Next image');
-        nextBtn.innerHTML = '❯';
-        overlay.appendChild(nextBtn);
+    const nextButton = document.createElement('button');
+    nextButton.className = 'gallery-modal-nav gallery-modal-next';
+    nextButton.type = 'button';
+    nextButton.setAttribute('aria-label', 'Next image');
+    nextButton.textContent = '›';
+    dialog.appendChild(nextButton);
 
-        // Counter
-        const counter = document.createElement('div');
-        counter.className = 'gallery-modal-counter';
-        overlay.appendChild(counter);
+    const counter = document.createElement('p');
+    counter.className = 'gallery-modal-counter';
+    counter.setAttribute('aria-live', 'polite');
+    counter.setAttribute('aria-atomic', 'true');
+    dialog.appendChild(counter);
 
-        function updateCounter() {
-            counter.textContent = `${currentImageIndex + 1} / ${galleryImages.length}`;
-        }
+    let currentIndex = index;
 
-        function showImage(index) {
-            if (index < 0) {
-                currentImageIndex = galleryImages.length - 1;
-            } else if (index >= galleryImages.length) {
-                currentImageIndex = 0;
-            } else {
-                currentImageIndex = index;
-            }
+    function showImage(nextIndex) {
+      currentIndex = (nextIndex + images.length) % images.length;
+      image.src = images[currentIndex].src;
+      image.alt = images[currentIndex].alt;
+      dialog.setAttribute('aria-label', images[currentIndex].alt || 'Image gallery');
+      counter.textContent = `Image ${currentIndex + 1} of ${images.length}`;
+    }
 
-            img.src = galleryImages[currentImageIndex].src;
-            img.alt = galleryImages[currentImageIndex].alt || 'Gallery image';
-            updateCounter();
-        }
+    function closeGallery() {
+      if (dialog.open) dialog.close();
+    }
 
-        function removeOverlay() {
-            if (overlay.parentNode) overlay.parentNode.removeChild(overlay);
-            if (close.parentNode) close.parentNode.removeChild(close);
-            document.removeEventListener('keydown', onKey);
-        }
+    closeButton.addEventListener('click', closeGallery);
+    previousButton.addEventListener('click', () => showImage(currentIndex - 1));
+    nextButton.addEventListener('click', () => showImage(currentIndex + 1));
 
-        function onKey(e) {
-            if (e.key === 'Escape') removeOverlay();
-            if (e.key === 'ArrowLeft') prevBtn.click();
-            if (e.key === 'ArrowRight') nextBtn.click();
-        }
+    dialog.addEventListener('click', event => {
+      if (event.target === dialog) closeGallery();
+    });
 
-        overlay.addEventListener('click', function (ev) {
-            if (ev.target === overlay) removeOverlay();
+    dialog.addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft' && images.length > 1) {
+        event.preventDefault();
+        showImage(currentIndex - 1);
+      } else if (event.key === 'ArrowRight' && images.length > 1) {
+        event.preventDefault();
+        showImage(currentIndex + 1);
+      }
+    });
+
+    dialog.addEventListener('close', () => {
+      dialog.remove();
+      if (trigger.isConnected) trigger.focus({ preventScroll: true });
+    }, { once: true });
+
+    previousButton.disabled = images.length < 2;
+    nextButton.disabled = images.length < 2;
+    showImage(index);
+    document.body.appendChild(dialog);
+    dialog.showModal();
+    closeButton.focus();
+  }
+
+  function attachGalleryControls() {
+    document.querySelectorAll(gallerySelector).forEach(gallery => {
+      const images = Array.from(gallery.querySelectorAll('img')).map((image, index) => {
+        if (!image.alt.trim()) image.alt = `Gallery image ${index + 1}`;
+        image.setAttribute('role', 'button');
+        image.setAttribute('tabindex', '0');
+        image.setAttribute('aria-haspopup', 'dialog');
+        image.setAttribute('aria-label', `View image ${index + 1}: ${image.alt}`);
+        return { src: image.currentSrc || image.src, alt: image.alt, element: image };
+      });
+
+      images.forEach((item, index) => {
+        const image = item.element;
+        if (image.dataset.galleryBound) return;
+
+        image.dataset.galleryBound = 'true';
+        image.addEventListener('click', () => openGallery(images, index, image));
+        image.addEventListener('keydown', event => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            openGallery(images, index, image);
+          }
         });
+      });
+    });
+  }
 
-        close.addEventListener('click', removeOverlay);
-        prevBtn.addEventListener('click', () => showImage(currentImageIndex - 1));
-        nextBtn.addEventListener('click', () => showImage(currentImageIndex + 1));
-
-        document.addEventListener('keydown', onKey);
-
-        return {
-            overlay,
-            img,
-            close,
-            prevBtn,
-            nextBtn,
-            counter,
-            updateCounter,
-            showImage,
-            remove: removeOverlay,
-        };
-    }
-
-    function openImage(src, alt, index, allImages) {
-        const existing = document.querySelector('.gallery-modal-overlay');
-        if (existing) existing.parentNode.removeChild(existing);
-        const existingClose = document.querySelector('.gallery-modal-close');
-        if (existingClose) existingClose.parentNode.removeChild(existingClose);
-
-        galleryImages = allImages;
-        currentImageIndex = index;
-
-        const o = createOverlay();
-        o.img.src = src;
-        if (alt) o.img.alt = alt;
-        o.updateCounter();
-        document.body.appendChild(o.overlay);
-    }
-
-    function attachHandlers() {
-        const galleryContainers = document.querySelectorAll('.story-gallery, .character-gallery');
-
-        galleryContainers.forEach(container => {
-            const imgs = container.querySelectorAll('img');
-            const imagesArray = Array.from(imgs).map((img, idx) => ({
-                src: img.src || img.getAttribute('data-src'),
-                alt: img.alt || '',
-                element: img
-            }));
-
-            imgs.forEach((img, index) => {
-                // Don't double-bind
-                if (img.dataset.galleryBound) return;
-                img.dataset.galleryBound = '1';
-                img.style.touchAction = 'manipulation';
-                img.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    openImage(imagesArray[index].src, imagesArray[index].alt, index, imagesArray);
-                });
-            });
-        });
-    }
-
-    // Initial attach
-    attachHandlers();
-
-    // Re-attach on DOM changes
-    const obs = new MutationObserver(() => attachHandlers());
-    obs.observe(document.body, { childList: true, subtree: true });
+  attachGalleryControls();
+  const observer = new MutationObserver(attachGalleryControls);
+  observer.observe(document.body, { childList: true, subtree: true });
 });
