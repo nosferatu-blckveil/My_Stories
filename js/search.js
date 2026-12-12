@@ -136,6 +136,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     content.appendChild(title);
 
     const description = document.createElement('p');
+    description.className = 'card-description';
     description.textContent = project.description;
     content.appendChild(description);
 

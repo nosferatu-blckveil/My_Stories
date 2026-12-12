@@ -194,6 +194,13 @@ h1 {
   flex-grow: 1;
 }
 
+.card-content .card-description {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
 .card:hover {
   transform: translateY(-12px) scale(1.02);
   box-shadow: var(--shadow-lg);
@@ -244,6 +251,29 @@ h1 {
   color: var(--text-muted);
   box-shadow: var(--shadow-sm);
   transition: all 0.3s ease;
+}
+
+.story-description {
+  min-width: 0;
+}
+
+.story-description > .story-scripture {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 10;
+  cursor: pointer;
+}
+
+.story-description[open] > .story-scripture {
+  display: block;
+  overflow: visible;
+  -webkit-line-clamp: unset;
+}
+
+.story-description > .story-scripture:focus-visible {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: 4px;
 }
 
 .story-scripture:hover {

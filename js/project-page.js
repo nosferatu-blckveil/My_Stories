@@ -50,9 +50,13 @@ function renderProject(container, project) {
   }
 
   if (project.page.description) {
-    const description = document.createElement('blockquote');
-    description.className = 'story-scripture';
-    description.textContent = project.page.description;
+    const description = document.createElement('details');
+    description.className = 'story-description';
+
+    const summary = document.createElement('summary');
+    summary.className = 'story-scripture';
+    summary.textContent = project.page.description;
+    description.appendChild(summary);
     main.appendChild(description);
   }
 
@@ -100,6 +104,22 @@ function renderProject(container, project) {
   }
 
   container.appendChild(layout);
+
+  const description = layout.querySelector('.story-description');
+  if (description) {
+    const summary = description.querySelector('summary');
+    description.open = true;
+    const expandedHeight = summary.getBoundingClientRect().height;
+    description.open = false;
+    const collapsedHeight = summary.getBoundingClientRect().height;
+
+    if (expandedHeight <= collapsedHeight + 1) {
+      const text = document.createElement('blockquote');
+      text.className = 'story-scripture';
+      text.textContent = summary.textContent;
+      description.replaceWith(text);
+    }
+  }
 
   if (project.page.gallery.length) {
     const gallery = document.createElement('section');
