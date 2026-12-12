@@ -557,6 +557,19 @@ h1 {
   transform: translateY(-2px);
 }
 
+body:has(.character-profile) {
+  padding-top: clamp(80px, 9vw, 108px);
+}
+
+.character-profile ~ .nav-back {
+  position: absolute;
+  top: 16px;
+  left: clamp(12px, 4vw, 60px);
+  z-index: 10;
+  width: fit-content;
+  margin: 0;
+}
+
 /* RESPONSIVE DESIGN */
 
 /* Tablet (900px and below) */
