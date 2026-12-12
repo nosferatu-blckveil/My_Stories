@@ -39,7 +39,28 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "Oliver and Issak's unforgettable golden era, where football and friendship collide.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Amadou_Diallo/index.html",
+            "label": "Amadou Diallo"
+          },
+          {
+            "href": "assets/characters/Issak_Vogel/index.html",
+            "label": "Issak Vogel"
+          },
+          {
+            "href": "assets/characters/Liana_Silva/index.html",
+            "label": "Liana Silva"
+          },
+          {
+            "href": "assets/characters/Oliver_Silva/index.html",
+            "label": "Oliver Silva"
+          },
+          {
+            "href": "assets/characters/Renan_Teixeira/index.html",
+            "label": "Renan Teixeira"
+          }
+        ],
         "gallery": [],
         "readLink": null
       }
@@ -58,7 +79,44 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "A story about teens.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Caleb_Anderson/index.html",
+            "label": "Caleb Anderson",
+            "image": "assets/characters/Caleb_Anderson/gallery/1.jpg",
+            "alt": "Caleb Anderson"
+          },
+          {
+            "href": "assets/characters/Jay_Harris/index.html",
+            "label": "Jay Harris",
+            "image": "assets/characters/Jay_Harris/gallery/1.jpg",
+            "alt": "Jay Harris"
+          },
+          {
+            "href": "assets/characters/Liana_Smith/index.html",
+            "label": "Liana Smith",
+            "image": "assets/characters/Liana_Smith/gallery/1.jpg",
+            "alt": "Liana Smith"
+          },
+          {
+            "href": "assets/characters/Maya_Robinson/index.html",
+            "label": "Maya Robinson",
+            "image": "assets/characters/Maya_Robinson/gallery/1.jpg",
+            "alt": "Maya Robinson"
+          },
+          {
+            "href": "assets/characters/Nick_Brooks/index.html",
+            "label": "Nick Brooks",
+            "image": "assets/characters/Nick_Brooks/gallery/1.jpg",
+            "alt": "Nick Brooks"
+          },
+          {
+            "href": "assets/characters/Robbie_Bennet/index.html",
+            "label": "Robbie Bennet",
+            "image": "assets/characters/Robbie_Bennet/gallery/1.jpg",
+            "alt": "Robbie Bennet"
+          }
+        ],
         "gallery": [
           {
             "src": "assets/gallery/3.jpg",
@@ -490,15 +548,55 @@
         "characters": [
           {
             "href": "assets/characters/Eve_Miller/index.html",
-            "label": "Eve_Miller",
+            "label": "Eve Miller",
             "image": "assets/characters/Eve_Miller/gallery/profilePicture.png",
-            "alt": "Eve_Miller"
+            "alt": "Eve Miller"
           },
           {
             "href": "assets/characters/Jin_Miller/index.html",
-            "label": "Jin_Miller",
+            "label": "Jin Miller",
             "image": "assets/characters/Jin_Miller/gallery/profilePicture.png",
-            "alt": "Jin_Miller"
+            "alt": "Jin Miller"
+          },
+          {
+            "href": "assets/characters/Andrew_Collins/index.html",
+            "label": "Andrew Collins"
+          },
+          {
+            "href": "assets/characters/Claudia_Harper/index.html",
+            "label": "Claudia Harper",
+            "image": "assets/characters/Claudia_Harper/gallery/profilePicture.png",
+            "alt": "Claudia Harper"
+          },
+          {
+            "href": "assets/characters/Emel_Moreau_Navarro/index.html",
+            "label": "Emel Moreau Navarro",
+            "image": "assets/characters/Emel_Moreau_Navarro/gallery/profilePicture.png",
+            "alt": "Emel Moreau Navarro"
+          },
+          {
+            "href": "assets/characters/Luna_Moreau_Navarro/index.html",
+            "label": "Luna Moreau Navarro",
+            "image": "assets/characters/Luna_Moreau_Navarro/gallery/profilePicture.jpeg",
+            "alt": "Luna Moreau Navarro"
+          },
+          {
+            "href": "assets/characters/Margaret_Miller/index.html",
+            "label": "Margaret Miller",
+            "image": "assets/characters/Margaret_Miller/gallery/profilePicture.jpeg",
+            "alt": "Margaret Miller"
+          },
+          {
+            "href": "assets/characters/Oakley_Harper/index.html",
+            "label": "Oakley Harper",
+            "image": "assets/characters/Oakley_Harper/gallery/profilePicture.png",
+            "alt": "Oakley Harper"
+          },
+          {
+            "href": "assets/characters/Robert_Miller/index.html",
+            "label": "Robert Miller",
+            "image": "assets/characters/Robert_Miller/gallery/profilePicture.png",
+            "alt": "Robert Miller"
           }
         ],
         "gallery": [
@@ -670,7 +768,20 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "A story about the sins of the west.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Chayton/index.html",
+            "label": "Chayton",
+            "image": "assets/characters/Chayton/gallery/1.jpg",
+            "alt": "Chayton"
+          },
+          {
+            "href": "assets/characters/Ethan_Callahan/index.html",
+            "label": "Ethan Callahan",
+            "image": "assets/characters/Ethan_Callahan/gallery/1.jpg",
+            "alt": "Ethan Callahan"
+          }
+        ],
         "gallery": [
           {
             "src": "assets/gallery/3.jpg",
@@ -1078,7 +1189,28 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "A story about the top 10 most extraordinary moments.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Dex/index.html",
+            "label": "Dex"
+          },
+          {
+            "href": "assets/characters/Jota/index.html",
+            "label": "Jota",
+            "image": "assets/characters/Jota/gallery/profilePicture.png",
+            "alt": "Jota"
+          },
+          {
+            "href": "assets/characters/Jun/index.html",
+            "label": "Jun",
+            "image": "assets/characters/Jun/gallery/profilePicture.png",
+            "alt": "Jun"
+          },
+          {
+            "href": "assets/characters/Volt/index.html",
+            "label": "Volt"
+          }
+        ],
         "gallery": [],
         "readLink": {
           "href": "scenes.html",

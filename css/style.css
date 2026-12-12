@@ -346,6 +346,10 @@ h1 {
   transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
+.character-item-no-image {
+  grid-template-columns: 1fr;
+}
+
 .character-item img {
   width: 48px;
   height: 48px;
@@ -404,6 +408,10 @@ h1 {
   padding: 30px;
   border-radius: 18px;
   box-shadow: var(--shadow);
+}
+
+.character-profile-no-image {
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .character-image {

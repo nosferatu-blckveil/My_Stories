@@ -84,19 +84,24 @@ function renderProject(container, project) {
 
     project.page.characters.forEach(character => {
       const link = document.createElement('a');
-      link.className = 'character-item';
+      link.className = character.image
+        ? 'character-item'
+        : 'character-item character-item-no-image';
       link.href = character.href;
 
-      const image = document.createElement('img');
-      image.src = character.image;
-      image.alt = character.alt || character.label;
-      image.loading = 'lazy';
-      image.decoding = 'async';
+      if (character.image) {
+        const image = document.createElement('img');
+        image.src = character.image;
+        image.alt = character.alt || character.label;
+        image.loading = 'lazy';
+        image.decoding = 'async';
+        link.appendChild(image);
+      }
 
       const label = document.createElement('span');
       label.textContent = character.label;
 
-      link.append(image, label);
+      link.appendChild(label);
       guide.appendChild(link);
     });
 
