@@ -15,7 +15,16 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "A journey through the spaces between what is and what could be.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Maria_Alice/index.html",
+            "label": "Maria Alice"
+          },
+          {
+            "href": "assets/characters/Jeremias/index.html",
+            "label": "Jeremias"
+          }
+        ],
         "gallery": [],
         "readLink": {
           "href": "writing.html",
@@ -42,7 +51,7 @@
         "characters": [
           {
             "href": "assets/characters/Amadou_Diallo/index.html",
-            "label": "Amadou Diallo"
+            "label": "Marcus Luiz Fronteira"
           },
           {
             "href": "assets/characters/Issak_Vogel/index.html",
@@ -58,7 +67,7 @@
           },
           {
             "href": "assets/characters/Renan_Teixeira/index.html",
-            "label": "Renan Teixeira"
+            "label": "Wenderson \"Cabelo\" Souza"
           }
         ],
         "gallery": [],
@@ -375,7 +384,36 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "A story about the supernatural mysteries hidden in plain sight.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Annabeth_Whitaker/index.html",
+            "label": "Annabeth Whitaker (Annie)"
+          },
+          {
+            "href": "assets/characters/Dean_Winchester/index.html",
+            "label": "Dean Winchester"
+          },
+          {
+            "href": "assets/characters/Sam_Winchester/index.html",
+            "label": "Sam Winchester"
+          },
+          {
+            "href": "assets/characters/Bobby_Singer/index.html",
+            "label": "Bobby Singer"
+          },
+          {
+            "href": "assets/characters/Evelyn_Callahan/index.html",
+            "label": "Evelyn Callahan (Evie)"
+          },
+          {
+            "href": "assets/characters/Castiel/index.html",
+            "label": "Castiel"
+          },
+          {
+            "href": "assets/characters/Crowley/index.html",
+            "label": "Crowley"
+          }
+        ],
         "gallery": [],
         "readLink": {
           "href": "scenes.html",
@@ -621,7 +659,7 @@
       "title": "Survivors",
       "path": "stories/Survivors/index.html",
       "cover": "stories/Survivors/assets/gallery/cover.jpg",
-      "description": "Setting: 2035, twenty years after a fungal infection devastated the world in 2015.\n\nThe infection spread rapidly through human populations, collapsing governments and transforming infected people into increasingly dangerous creatures. Over the following decades, humanity fractured into military-controlled settlements, independent communities, traveling groups, extremist factions, and people who simply survive from day to day.\n\nThe story begins inside Fort Meridian, a heavily militarized settlement where Elliot Foster, 13, has spent his entire life.\n\nElliot has never experienced the apocalypse himself. To him, the walls, soldiers, rules, ration cards and patrols are simply normal. He's the son of one of the settlement's highest-ranking military officers, so he's grown up with considerably more comfort than most people.\n\nHe's also constantly breaking the rules.\n\nOne day, Elliot sneaks beyond the supervised perimeter. At the same time, a rebel assault begins against Fort Meridian. The fighting draws infected toward the settlement, and Elliot becomes stranded outside the protected area.\n\nHe should have died.\n\nInstead, he is rescued by Nikolai \"Nico\" Volkov, another thirteen-year-old who has spent three years surviving alone after his community was massacred by humans.\n\nThe two boys hide together until the attack ends.\n\nWhen they return to Fort Meridian, they discover that the settlement has been abandoned or destroyed. Elliot's parents are nowhere to be found.\n\nNico intends to leave.\n\nElliot follows him.\n\nNico repeatedly tells him to go away.\n\nElliot refuses.\n\nEventually, Nico gives up.\n\nAnd that is where their story truly begins.\n\nOver the following years, they travel through the remains of the old world, encountering infected, violent survivors, military factions, rebels, settlements, cults and people who demonstrate that humanity can be just as terrifying as the creatures outside the walls.\n\nNico is searching for one thing:\n\nhis little sister, Alina.\n\nElliot, meanwhile, slowly discovers that the boy he followed because he was afraid of being alone has become the closest thing he's ever had to a family.\n\nThe story follows them from childhood into adulthood as they lose people, gain friends, make terrible choices, survive impossible situations and slowly become each other's home.",
+      "description": "Setting: 2035, twenty years after a fungal infection devastated the world in 2015.\n\nThe infection spread rapidly through human populations, collapsing governments and transforming infected people into increasingly dangerous creatures. Over the following decades, humanity fractured into military-controlled settlements, independent communities, traveling groups, extremist factions, and people who simply survive from day to day.\n\nThe story begins inside Fort Meridian, a heavily militarized settlement where Theo Hayes, 13, has spent his entire life.\n\nTheo has never experienced the apocalypse himself. To him, the walls, soldiers, rules, ration cards and patrols are simply normal. He's the son of one of the settlement's highest-ranking military officers, so he's grown up with considerably more comfort than most people.\n\nHe's also constantly breaking the rules.\n\nOne day, Theo sneaks beyond the supervised perimeter. At the same time, a rebel assault begins against Fort Meridian. The fighting draws infected toward the settlement, and Theo becomes stranded outside the protected area.\n\nHe should have died.\n\nInstead, he is rescued by Nikolai \"Nico\" Volkov, another thirteen-year-old who has spent three years surviving alone after his community was massacred by humans.\n\nThe two boys hide together until the attack ends.\n\nWhen they return to Fort Meridian, they discover that the settlement has been abandoned or destroyed. Theo's parents are nowhere to be found.\n\nNico intends to leave.\n\nTheo follows him.\n\nNico repeatedly tells him to go away.\n\nTheo refuses.\n\nEventually, Nico gives up.\n\nAnd that is where their story truly begins.\n\nOver the following years, they travel through the remains of the old world, encountering infected, violent survivors, military factions, rebels, settlements, cults and people who demonstrate that humanity can be just as terrifying as the creatures outside the walls.\n\nNico is searching for one thing:\n\nhis little sister, Alina.\n\nTheo, meanwhile, slowly discovers that the boy he followed because he was afraid of being alone has become the closest thing he's ever had to a family.\n\nThe story follows them from childhood into adulthood as they lose people, gain friends, make terrible choices, survive impossible situations and slowly become each other's home.",
       "category": "Survival",
       "tags": [
         "infection",
@@ -629,20 +667,36 @@
       ],
       "page": {
         "cover": "assets/gallery/cover.jpg",
-        "description": "Setting: 2035, twenty years after a fungal infection devastated the world in 2015.\n\nThe infection spread rapidly through human populations, collapsing governments and transforming infected people into increasingly dangerous creatures. Over the following decades, humanity fractured into military-controlled settlements, independent communities, traveling groups, extremist factions, and people who simply survive from day to day.\n\nThe story begins inside Fort Meridian, a heavily militarized settlement where Elliot Foster, 13, has spent his entire life.\n\nElliot has never experienced the apocalypse himself. To him, the walls, soldiers, rules, ration cards and patrols are simply normal. He's the son of one of the settlement's highest-ranking military officers, so he's grown up with considerably more comfort than most people.\n\nHe's also constantly breaking the rules.\n\nOne day, Elliot sneaks beyond the supervised perimeter. At the same time, a rebel assault begins against Fort Meridian. The fighting draws infected toward the settlement, and Elliot becomes stranded outside the protected area.\n\nHe should have died.\n\nInstead, he is rescued by Nikolai \"Nico\" Volkov, another thirteen-year-old who has spent three years surviving alone after his community was massacred by humans.\n\nThe two boys hide together until the attack ends.\n\nWhen they return to Fort Meridian, they discover that the settlement has been abandoned or destroyed. Elliot's parents are nowhere to be found.\n\nNico intends to leave.\n\nElliot follows him.\n\nNico repeatedly tells him to go away.\n\nElliot refuses.\n\nEventually, Nico gives up.\n\nAnd that is where their story truly begins.\n\nOver the following years, they travel through the remains of the old world, encountering infected, violent survivors, military factions, rebels, settlements, cults and people who demonstrate that humanity can be just as terrifying as the creatures outside the walls.\n\nNico is searching for one thing:\n\nhis little sister, Alina.\n\nElliot, meanwhile, slowly discovers that the boy he followed because he was afraid of being alone has become the closest thing he's ever had to a family.\n\nThe story follows them from childhood into adulthood as they lose people, gain friends, make terrible choices, survive impossible situations and slowly become each other's home.",
+        "description": "Setting: 2035, twenty years after a fungal infection devastated the world in 2015.\n\nThe infection spread rapidly through human populations, collapsing governments and transforming infected people into increasingly dangerous creatures. Over the following decades, humanity fractured into military-controlled settlements, independent communities, traveling groups, extremist factions, and people who simply survive from day to day.\n\nThe story begins inside Fort Meridian, a heavily militarized settlement where Theo Hayes, 13, has spent his entire life.\n\nTheo has never experienced the apocalypse himself. To him, the walls, soldiers, rules, ration cards and patrols are simply normal. He's the son of one of the settlement's highest-ranking military officers, so he's grown up with considerably more comfort than most people.\n\nHe's also constantly breaking the rules.\n\nOne day, Theo sneaks beyond the supervised perimeter. At the same time, a rebel assault begins against Fort Meridian. The fighting draws infected toward the settlement, and Theo becomes stranded outside the protected area.\n\nHe should have died.\n\nInstead, he is rescued by Nikolai \"Nico\" Volkov, another thirteen-year-old who has spent three years surviving alone after his community was massacred by humans.\n\nThe two boys hide together until the attack ends.\n\nWhen they return to Fort Meridian, they discover that the settlement has been abandoned or destroyed. Theo's parents are nowhere to be found.\n\nNico intends to leave.\n\nTheo follows him.\n\nNico repeatedly tells him to go away.\n\nTheo refuses.\n\nEventually, Nico gives up.\n\nAnd that is where their story truly begins.\n\nOver the following years, they travel through the remains of the old world, encountering infected, violent survivors, military factions, rebels, settlements, cults and people who demonstrate that humanity can be just as terrifying as the creatures outside the walls.\n\nNico is searching for one thing:\n\nhis little sister, Alina.\n\nTheo, meanwhile, slowly discovers that the boy he followed because he was afraid of being alone has become the closest thing he's ever had to a family.\n\nThe story follows them from childhood into adulthood as they lose people, gain friends, make terrible choices, survive impossible situations and slowly become each other's home.",
         "guide": "Characters",
         "characters": [
           {
-            "href": "assets/characters/Elliot/index.html",
-            "label": "Elliot",
-            "image": "assets/characters/Elliot/gallery/profilePicture.png",
-            "alt": "Elliot"
+            "href": "assets/characters/Theo_Hayes/index.html",
+            "label": "Theo Hayes",
+            "image": "assets/characters/Theo_Hayes/gallery/profilePicture.png",
+            "alt": "Theo Hayes"
           },
           {
             "href": "assets/characters/Nico/index.html",
             "label": "Nico",
             "image": "assets/characters/Nico/gallery/profilePicture.png",
             "alt": "Nico"
+          },
+          {
+            "href": "assets/characters/Mara_Bennet/index.html",
+            "label": "Mara Bennet"
+          },
+          {
+            "href": "assets/characters/Caleb_Mason/index.html",
+            "label": "Caleb Mason"
+          },
+          {
+            "href": "assets/characters/Alina_Volkov/index.html",
+            "label": "Alina Volkov"
+          },
+          {
+            "href": "assets/characters/Lucian_Vey/index.html",
+            "label": "Lucian Vey"
           }
         ],
         "gallery": [
@@ -1007,28 +1061,16 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "Two boys with extraordinary powers, trapped in a world of secrets and danger.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
-        "gallery": [],
-        "readLink": null
-      }
-    },
-    {
-      "id": "Big_Brother",
-      "title": "Big Brother",
-      "path": "stories/Big_Brother/index.html",
-      "cover": "stories/Big_Brother/assets/gallery/cover.jpg",
-      "description": "Two boys navigating power, loyalty, and the weight of secrets.",
-      "category": "Drama",
-      "tags": [
-        "power",
-        "loyalty",
-        "secrets"
-      ],
-      "page": {
-        "cover": "assets/gallery/cover.jpg",
-        "description": "Two boys navigating power, loyalty, and the weight of secrets.",
-        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Apollo/index.html",
+            "label": "Apollo"
+          },
+          {
+            "href": "assets/characters/Ares/index.html",
+            "label": "Ares"
+          }
+        ],
         "gallery": [],
         "readLink": null
       }
@@ -1048,7 +1090,24 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "Dead boys detectives investigating the mysteries that bind them together.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/James_Hale/index.html",
+            "label": "James Hale (Jamie)"
+          },
+          {
+            "href": "assets/characters/Edmund_Charles_Whitmore/index.html",
+            "label": "Edmund Charles Whitmore (Eddie)"
+          },
+          {
+            "href": "assets/characters/Leonard_Crowhurst/index.html",
+            "label": "Dr. Leonard Crowhurst"
+          },
+          {
+            "href": "assets/characters/Aiko_Tanaka/index.html",
+            "label": "Aiko Tanaka"
+          }
+        ],
         "gallery": [],
         "readLink": null
       }
@@ -1069,7 +1128,48 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "Dois herdeiros enfrentam o jogo do poder e os segredos de suas famílias.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Dante_Valenca_Moreira/index.html",
+            "label": "Dante Valença Moreira — Príncipe"
+          },
+          {
+            "href": "assets/characters/Ivan_Matos_da_Silva/index.html",
+            "label": "Iván Matos da Silva — Trinca"
+          },
+          {
+            "href": "assets/characters/Augusto_Valenca_Moreira/index.html",
+            "label": "Augusto Valença Moreira — Patrício"
+          },
+          {
+            "href": "assets/characters/Helena_Valenca_Moreira/index.html",
+            "label": "Helena Valença Moreira — Madame"
+          },
+          {
+            "href": "assets/characters/Isabela_Valenca_Moreira/index.html",
+            "label": "Isabela Valença Moreira — Serafina"
+          },
+          {
+            "href": "assets/characters/Rogerio_Matos_da_Silva/index.html",
+            "label": "Rogério Matos da Silva — Sorriso"
+          },
+          {
+            "href": "assets/characters/Darlene_Matos_da_Silva/index.html",
+            "label": "Darlene Matos da Silva — Rosa Negra"
+          },
+          {
+            "href": "assets/characters/Elio_Matos_da_Silva/index.html",
+            "label": "Élio Matos da Silva — Leão"
+          },
+          {
+            "href": "assets/characters/Marina_Matos_da_Silva/index.html",
+            "label": "Marina Matos da Silva — Rosa Branca"
+          },
+          {
+            "href": "assets/characters/Renan_Matos_da_Silva/index.html",
+            "label": "Renan Matos da Silva — Chuva"
+          }
+        ],
         "gallery": [],
         "readLink": null
       }
@@ -1088,7 +1188,36 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "Aiden and Noah's story unfolds under the cover of darkness.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Aiden_Blake/index.html",
+            "label": "Aiden Blake"
+          },
+          {
+            "href": "assets/characters/Noah_Miller/index.html",
+            "label": "Noah Miller"
+          },
+          {
+            "href": "assets/characters/William_Blake/index.html",
+            "label": "William Blake"
+          },
+          {
+            "href": "assets/characters/Eleanor_Blake/index.html",
+            "label": "Eleanor Blake"
+          },
+          {
+            "href": "assets/characters/Vera_Miller/index.html",
+            "label": "Vera Miller"
+          },
+          {
+            "href": "assets/characters/Robert_Miller/index.html",
+            "label": "Robert Miller"
+          },
+          {
+            "href": "assets/characters/The_Sculptor/index.html",
+            "label": "The Sculptor"
+          }
+        ],
         "gallery": [],
         "readLink": {
           "href": "scenes.html",
@@ -1111,7 +1240,16 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "A story where death and life collide in unexpected ways.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Lee_Jun-ho/index.html",
+            "label": "Lee Jun-ho"
+          },
+          {
+            "href": "assets/characters/Moon_Seo-rin/index.html",
+            "label": "Moon Seo-rin"
+          }
+        ],
         "gallery": [],
         "readLink": {
           "href": "writing.html",
@@ -1153,7 +1291,20 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "The daughter of Doctor Strange and America Chavez discovers her own cosmic destiny.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Iris_Strange/index.html",
+            "label": "Iris Strange"
+          },
+          {
+            "href": "assets/characters/America_Chavez/index.html",
+            "label": "America Chavez"
+          },
+          {
+            "href": "assets/characters/Stephen_Strange/index.html",
+            "label": "Stephen Strange"
+          }
+        ],
         "gallery": [],
         "readLink": null
       }
@@ -1170,7 +1321,32 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "A story about St. Aurora.",
         "guide": "",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Elias_Navarro/index.html",
+            "label": "Elias \"Eli\" Navarro"
+          },
+          {
+            "href": "assets/characters/Julian_Cross/index.html",
+            "label": "Julian Cross"
+          },
+          {
+            "href": "assets/characters/Samira_Patel/index.html",
+            "label": "Samira \"Mira\" Patel"
+          },
+          {
+            "href": "assets/characters/Clara_Bennett/index.html",
+            "label": "Clara Bennett"
+          },
+          {
+            "href": "assets/characters/Jordan_Reed/index.html",
+            "label": "Jordan Reed"
+          },
+          {
+            "href": "assets/characters/Zara_Mitchell/index.html",
+            "label": "Zara Mitchell"
+          }
+        ],
         "gallery": [],
         "readLink": null
       }
@@ -1233,7 +1409,30 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "A tale of danger, beauty, and redemption through the rose thorns.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Saint/index.html",
+            "label": "Julian \"Saint\" Graves",
+            "image": "assets/characters/Saint/gallery/1.png",
+            "alt": "Julian \"Saint\" Graves"
+          },
+          {
+            "href": "assets/characters/Reed/index.html",
+            "label": "Jamie \"Reed\" Reed",
+            "image": "assets/characters/Reed/gallery/profilePicture.png",
+            "alt": "Jamie \"Reed\" Reed"
+          },
+          {
+            "href": "assets/characters/Lucky/index.html",
+            "label": "Elliot \"Lucky\" Quinn"
+          },
+          {
+            "href": "assets/characters/Ace/index.html",
+            "label": "Malcolm \"Ace\" Hayes",
+            "image": "assets/characters/Ace/gallery/profilePicture.png",
+            "alt": "Malcolm \"Ace\" Hayes"
+          }
+        ],
         "gallery": [],
         "readLink": {
           "href": "scenes.html",
@@ -1253,7 +1452,42 @@
         "cover": "assets/gallery/cover.jpg",
         "description": "A story about True Originals.",
         "guide": "",
-        "characters": [],
+        "characters": [
+          {
+            "href": "assets/characters/Hope/index.html",
+            "label": "Hope Mikaelson",
+            "image": "assets/characters/Hope/gallery/profilePicture.png",
+            "alt": "Hope Mikaelson"
+          },
+          {
+            "href": "assets/characters/Elizabeth/index.html",
+            "label": "Elizabeth Viremont",
+            "image": "assets/characters/Elizabeth/gallery/profilePicture.png",
+            "alt": "Elizabeth Viremont"
+          },
+          {
+            "href": "assets/characters/Beatrice_Hawthorne/index.html",
+            "label": "Beatrice Hawthorne"
+          },
+          {
+            "href": "assets/characters/Declan_OConnell/index.html",
+            "label": "Declan O'Connell"
+          },
+          {
+            "href": "assets/characters/Alaric/index.html",
+            "label": "Alaric Viremont"
+          },
+          {
+            "href": "assets/characters/Genevieve/index.html",
+            "label": "Gemevieve Viremont",
+            "image": "assets/characters/Genevieve/gallery/profilePicture.jpeg",
+            "alt": "Gemevieve Viremont"
+          },
+          {
+            "href": "assets/characters/Kyle_Viremont/index.html",
+            "label": "Kyle Viremont"
+          }
+        ],
         "gallery": [],
         "readLink": null
       }
