@@ -32,7 +32,7 @@ for file in sorted(root.rglob("assets/characters/*/index.html")):
         items = sorted(gallery_dir.iterdir(), key=lambda p: p.name.lower())
         images = [
             p.name for p in items
-            if p.is_file() and p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".gif"}
+            if p.is_file() and p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"}
         ]
         profile_candidates = [
             name for name in images if "profile" in name.lower()
@@ -42,11 +42,8 @@ for file in sorted(root.rglob("assets/characters/*/index.html")):
         gallery_files = [
             name for name in images if "profile" not in name.lower()
         ]
-        if not gallery_files:
-            gallery_files = ["1.png"]
-
     if not gallery_files:
-        gallery_files = ["1.png"]
+        gallery_files = []
 
     gallery_html = "\n".join(
         f'      <img src="gallery/{img}" alt="{title}" />' for img in gallery_files[:18]

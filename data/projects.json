@@ -387,31 +387,45 @@
         "characters": [
           {
             "href": "assets/characters/Annabeth_Whitaker/index.html",
-            "label": "Annabeth Whitaker (Annie)"
+            "label": "Annabeth Whitaker (Annie)",
+            "image": "assets/characters/Annabeth_Whitaker/gallery/profilePicture.jpg",
+            "alt": "Annabeth Whitaker"
           },
           {
             "href": "assets/characters/Dean_Winchester/index.html",
-            "label": "Dean Winchester"
+            "label": "Dean Winchester",
+            "image": "assets/characters/Dean_Winchester/gallery/profilePicture.jpg",
+            "alt": "Dean Winchester "
           },
           {
             "href": "assets/characters/Sam_Winchester/index.html",
-            "label": "Sam Winchester"
+            "label": "Sam Winchester",
+            "image": "assets/characters/Sam_Winchester/gallery/profilePicture.jpg",
+            "alt": "Sam Winchester"
           },
           {
             "href": "assets/characters/Bobby_Singer/index.html",
-            "label": "Bobby Singer"
+            "label": "Bobby Singer",
+            "image": "assets/characters/Bobby_Singer/gallery/profilePicture.jpg",
+            "alt": "Bobby Singer"
           },
           {
             "href": "assets/characters/Evelyn_Callahan/index.html",
-            "label": "Evelyn Callahan (Evie)"
+            "label": "Evelyn Callahan (Evie)",
+            "image": "assets/characters/Evelyn_Callahan/gallery/profilePicture.jpg",
+            "alt": "Evelyn Callahan"
           },
           {
             "href": "assets/characters/Castiel/index.html",
-            "label": "Castiel"
+            "label": "Castiel",
+            "image": "assets/characters/Castiel/gallery/profilePicture.jpg",
+            "alt": "Castiel"
           },
           {
             "href": "assets/characters/Crowley/index.html",
-            "label": "Crowley"
+            "label": "Crowley",
+            "image": "assets/characters/Crowley/gallery/profilePicture.jpg",
+            "alt": "Crowley"
           }
         ],
         "gallery": [],
@@ -1486,6 +1500,284 @@
           {
             "href": "assets/characters/Kyle_Viremont/index.html",
             "label": "Kyle Viremont"
+          }
+        ],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "The_Vanguard_Academy",
+      "title": "The Vanguard Academy",
+      "path": "stories/The_Vanguard_Academy/index.html",
+      "cover": "stories/The_Vanguard_Academy/assets/gallery/cover.jpg",
+      "description": "A new generation discovers power, ambition, and the bonds that could reshape the Vanguard Academy.",
+      "category": "Fantasy",
+      "tags": [
+        "academy",
+        "powers",
+        "friendship"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "A new generation discovers power, ambition, and the bonds that could reshape the Vanguard Academy.",
+        "guide": "Characters",
+        "characters": [
+          {
+            "href": "assets/characters/Adrian_Vale/index.html",
+            "label": "Adrian Vale",
+            "image": "assets/characters/Adrian_Vale/gallery/profilePicture.svg",
+            "alt": "Adrian Vale"
+          },
+          {
+            "href": "assets/characters/Cassian_Cas_Dray/index.html",
+            "label": "Cassian \"Cas\" Dray",
+            "image": "assets/characters/Cassian_Cas_Dray/gallery/profilePicture.svg",
+            "alt": "Cassian Cas Dray"
+          },
+          {
+            "href": "assets/characters/Elisabeth_Crane/index.html",
+            "label": "Elisabeth Crane",
+            "image": "assets/characters/Elisabeth_Crane/gallery/profilePicture.svg",
+            "alt": "Elisabeth Crane"
+          },
+          {
+            "href": "assets/characters/Nolan_Reed/index.html",
+            "label": "Nolan Reed",
+            "image": "assets/characters/Nolan_Reed/gallery/profilePicture.svg",
+            "alt": "Nolan Reed"
+          },
+          {
+            "href": "assets/characters/Tamsin_Tammy_Holt/index.html",
+            "label": "Tamsin \"Tammy\" Holt",
+            "image": "assets/characters/Tamsin_Tammy_Holt/gallery/profilePicture.svg",
+            "alt": "Tamsin Tammy Holt"
+          },
+          {
+            "href": "assets/characters/Magnus_Vale/index.html",
+            "label": "Magnus Vale",
+            "image": "assets/characters/Magnus_Vale/gallery/profilePicture.svg",
+            "alt": "Magnus Vale"
+          }
+        ],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "Fire_and_Wind",
+      "title": "Fire and Wind",
+      "path": "stories/Fire_and_Wind/index.html",
+      "cover": "stories/Fire_and_Wind/assets/gallery/cover.jpg",
+      "description": "Power moves through a divided court, where fire, wind, loyalty, and destiny collide.",
+      "category": "Historical Fantasy",
+      "tags": [
+        "court",
+        "dynasty",
+        "elements"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "Power moves through a divided court, where fire, wind, loyalty, and destiny collide.",
+        "guide": "Characters",
+        "characters": [
+          {
+            "href": "assets/characters/Li_Yan/index.html",
+            "label": "Li Yan",
+            "image": "assets/characters/Li_Yan/gallery/profilePicture.svg",
+            "alt": "Li Yan"
+          },
+          {
+            "href": "assets/characters/Xu_Wen/index.html",
+            "label": "Xu Wen",
+            "image": "assets/characters/Xu_Wen/gallery/profilePicture.svg",
+            "alt": "Xu Wen"
+          },
+          {
+            "href": "assets/characters/Shen_Guowei/index.html",
+            "label": "Shen Guowei",
+            "image": "assets/characters/Shen_Guowei/gallery/profilePicture.svg",
+            "alt": "Shen Guowei"
+          },
+          {
+            "href": "assets/characters/Emperor_Liang_Xuande/index.html",
+            "label": "Emperor Liang Xuande",
+            "image": "assets/characters/Emperor_Liang_Xuande/gallery/profilePicture.svg",
+            "alt": "Emperor Liang Xuande"
+          },
+          {
+            "href": "assets/characters/Empress_Hong_Yanshu/index.html",
+            "label": "Empress Hong Yanshu",
+            "image": "assets/characters/Empress_Hong_Yanshu/gallery/profilePicture.svg",
+            "alt": "Empress Hong Yanshu"
+          }
+        ],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "The_Boat",
+      "title": "The Boat",
+      "path": "stories/The_Boat/index.html",
+      "cover": "stories/The_Boat/assets/gallery/cover.jpg",
+      "description": "Across uncertain waters, a voyage becomes a test of trust, courage, and what each traveler leaves behind.",
+      "category": "Adventure",
+      "tags": [
+        "voyage",
+        "friendship",
+        "survival"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "Across uncertain waters, a voyage becomes a test of trust, courage, and what each traveler leaves behind.",
+        "guide": "Characters",
+        "characters": [
+          {
+            "href": "assets/characters/Diana_Ortiz/index.html",
+            "label": "Diana Ortiz",
+            "image": "assets/characters/Diana_Ortiz/gallery/profilePicture.svg",
+            "alt": "Diana Ortiz"
+          },
+          {
+            "href": "assets/characters/Diego_Alvarez/index.html",
+            "label": "Diego Álvarez",
+            "image": "assets/characters/Diego_Alvarez/gallery/profilePicture.svg",
+            "alt": "Diego Alvarez"
+          },
+          {
+            "href": "assets/characters/Lucas_Andrade/index.html",
+            "label": "Lucas Andrade",
+            "image": "assets/characters/Lucas_Andrade/gallery/profilePicture.svg",
+            "alt": "Lucas Andrade"
+          },
+          {
+            "href": "assets/characters/Elena_Vargas/index.html",
+            "label": "Elena Vargas",
+            "image": "assets/characters/Elena_Vargas/gallery/profilePicture.svg",
+            "alt": "Elena Vargas"
+          },
+          {
+            "href": "assets/characters/Marco_Ruiz/index.html",
+            "label": "Marco Ruiz",
+            "image": "assets/characters/Marco_Ruiz/gallery/profilePicture.svg",
+            "alt": "Marco Ruiz"
+          },
+          {
+            "href": "assets/characters/Camila_Duarte/index.html",
+            "label": "Camila Duarte",
+            "image": "assets/characters/Camila_Duarte/gallery/profilePicture.svg",
+            "alt": "Camila Duarte"
+          },
+          {
+            "href": "assets/characters/Matteo_Silva/index.html",
+            "label": "Matteo Silva",
+            "image": "assets/characters/Matteo_Silva/gallery/profilePicture.svg",
+            "alt": "Matteo Silva"
+          },
+          {
+            "href": "assets/characters/Valeria_Cruz/index.html",
+            "label": "Valeria Cruz",
+            "image": "assets/characters/Valeria_Cruz/gallery/profilePicture.svg",
+            "alt": "Valeria Cruz"
+          }
+        ],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "Sideways",
+      "title": "Sideways",
+      "path": "stories/Sideways/index.html",
+      "cover": "stories/Sideways/assets/gallery/cover.jpg",
+      "description": "Two families, separate lives, and an unexpected turn that reveals how closely every path is connected.",
+      "category": "Drama",
+      "tags": [
+        "family",
+        "alternate-paths",
+        "secrets"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "Two families, separate lives, and an unexpected turn that reveals how closely every path is connected.",
+        "guide": "Characters",
+        "characters": [
+          {
+            "href": "assets/characters/Christopher_Chris_Perry/index.html",
+            "label": "Christopher \"Chris\" Perry",
+            "image": "assets/characters/Christopher_Chris_Perry/gallery/profilePicture.svg",
+            "alt": "Christopher Chris Perry"
+          },
+          {
+            "href": "assets/characters/Connor_Dawson/index.html",
+            "label": "Connor Dawson",
+            "image": "assets/characters/Connor_Dawson/gallery/profilePicture.svg",
+            "alt": "Connor Dawson"
+          },
+          {
+            "href": "assets/characters/Alicia_Perry/index.html",
+            "label": "Alicia Perry",
+            "image": "assets/characters/Alicia_Perry/gallery/profilePicture.svg",
+            "alt": "Alicia Perry"
+          },
+          {
+            "href": "assets/characters/Frank_Dawson/index.html",
+            "label": "Frank Dawson",
+            "image": "assets/characters/Frank_Dawson/gallery/profilePicture.svg",
+            "alt": "Frank Dawson"
+          }
+        ],
+        "gallery": [],
+        "readLink": null
+      }
+    },
+    {
+      "id": "Velune",
+      "title": "Vélune",
+      "path": "stories/Velune/index.html",
+      "cover": "stories/Velune/assets/gallery/cover.jpg",
+      "description": "Five voices emerge beneath the lights of Vélune, each carrying a secret worth uncovering.",
+      "category": "Music",
+      "tags": [
+        "music",
+        "identity",
+        "performance"
+      ],
+      "page": {
+        "cover": "assets/gallery/cover.jpg",
+        "description": "Five voices emerge beneath the lights of Vélune, each carrying a secret worth uncovering.",
+        "guide": "Characters",
+        "characters": [
+          {
+            "href": "assets/characters/Han_Yuna_Yuna/index.html",
+            "label": "Han Yu-na (Yuna)",
+            "image": "assets/characters/Han_Yuna_Yuna/gallery/profilePicture.svg",
+            "alt": "Han Yuna"
+          },
+          {
+            "href": "assets/characters/Seo_Sora_Sora/index.html",
+            "label": "Seo So-ra (Sora)",
+            "image": "assets/characters/Seo_Sora_Sora/gallery/profilePicture.svg",
+            "alt": "Seo Sora"
+          },
+          {
+            "href": "assets/characters/Kang_Hyejin_Raven/index.html",
+            "label": "Kang Hye-jin (Raven)",
+            "image": "assets/characters/Kang_Hyejin_Raven/gallery/profilePicture.svg",
+            "alt": "Kang Hyejin Raven"
+          },
+          {
+            "href": "assets/characters/Choi_Minah_Mina/index.html",
+            "label": "Choi Min-ah (Mina)",
+            "image": "assets/characters/Choi_Minah_Mina/gallery/profilePicture.svg",
+            "alt": "Choi Minah Mina"
+          },
+          {
+            "href": "assets/characters/Park_Eunchae_Eunchae/index.html",
+            "label": "Park Eun-chae (Eunchae)",
+            "image": "assets/characters/Park_Eunchae_Eunchae/gallery/profilePicture.svg",
+            "alt": "Park Eunchae Eunchae"
           }
         ],
         "gallery": [],
