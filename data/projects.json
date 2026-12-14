@@ -1308,15 +1308,21 @@
         "characters": [
           {
             "href": "assets/characters/Iris_Strange/index.html",
-            "label": "Iris Strange"
+            "label": "Iris Strange",
+            "image": "assets/characters/Iris_Strange/gallery/profilePicture.jpg",
+            "alt": "Iris Strange"
           },
           {
             "href": "assets/characters/America_Chavez/index.html",
-            "label": "America Chavez"
+            "label": "America Chavez",
+            "image": "assets/characters/America_Chavez/gallery/profilePicture.png",
+            "alt": "America Chavez"
           },
           {
             "href": "assets/characters/Stephen_Strange/index.html",
-            "label": "Stephen Strange"
+            "label": "Stephen Strange",
+            "image": "assets/characters/Stephen_Strange/gallery/profilePicture.jpg",
+            "alt": "Stephen Strange"
           }
         ],
         "gallery": [],
