@@ -1094,7 +1094,7 @@
       "title": "Bound",
       "path": "stories/Bound/index.html",
       "cover": "stories/Bound/assets/gallery/cover.jpg",
-      "description": "Dead boys detectives investigating the mysteries that bind them together.",
+      "description": "Working title: Blackthorn\n\nDuring the Second World War, two seventeen-year-old British soldiers, James Hale and Edmund Whitmore, are assigned to guard a mysterious piece of recovered enemy technology. When the device unexpectedly activates, a devastating shockwave destroys the entire facility, leaving no survivors except the two boys.\n\nFound among the ruins, still holding hands, Jamie and Eddie are taken to a secret medical facility. Their bodies recover from impossible injuries, they stop aging, and strange abilities begin to emerge. What follows is thirty-five years of imprisonment, experimentation and unanswered questions.\n\nIn 1978, they finally escape.\n\nWith the government searching for them, the boys find an unlikely ally in Dr. Leonard Crowhurst, a former government scientist who offers them refuge in his secluded mansion, Blackthorn House.\n\nBut the world outside is far stranger than they ever imagined.\n\nHidden beneath ordinary society is an entire world of unexplained phenomena: supernatural abilities, mysterious creatures, strange occurrences and people who have been changed by things they cannot understand. Governments conceal the truth, institutions silence the victims, and countless individuals disappear into classified projects.\n\nWith Leonard's knowledge and their own extraordinary abilities, Jamie and Eddie begin investigating these incidents, gradually encountering others who have suffered similar fates.\n\nAmong them is Aiko Tanaka, a rebellious seventeen-year-old girl who can see the dead after surviving a near-death experience.\n\nWhat begins as an attempt to understand their own existence slowly becomes something much bigger.\n\nA group of strangers, misfits and outcasts find themselves brought together by circumstances beyond their control. They have no idea what they're doing, no guarantee of safety, and certainly no shortage of problems.\n\nBut perhaps, for the first time, they have somewhere to belong.",
       "category": "Mystery",
       "tags": [
         "detectives",
@@ -1102,7 +1102,7 @@
       ],
       "page": {
         "cover": "assets/gallery/cover.jpg",
-        "description": "Dead boys detectives investigating the mysteries that bind them together.",
+        "description": "Working title: Blackthorn\n\nDuring the Second World War, two seventeen-year-old British soldiers, James Hale and Edmund Whitmore, are assigned to guard a mysterious piece of recovered enemy technology. When the device unexpectedly activates, a devastating shockwave destroys the entire facility, leaving no survivors except the two boys.\n\nFound among the ruins, still holding hands, Jamie and Eddie are taken to a secret medical facility. Their bodies recover from impossible injuries, they stop aging, and strange abilities begin to emerge. What follows is thirty-five years of imprisonment, experimentation and unanswered questions.\n\nIn 1978, they finally escape.\n\nWith the government searching for them, the boys find an unlikely ally in Dr. Leonard Crowhurst, a former government scientist who offers them refuge in his secluded mansion, Blackthorn House.\n\nBut the world outside is far stranger than they ever imagined.\n\nHidden beneath ordinary society is an entire world of unexplained phenomena: supernatural abilities, mysterious creatures, strange occurrences and people who have been changed by things they cannot understand. Governments conceal the truth, institutions silence the victims, and countless individuals disappear into classified projects.\n\nWith Leonard's knowledge and their own extraordinary abilities, Jamie and Eddie begin investigating these incidents, gradually encountering others who have suffered similar fates.\n\nAmong them is Aiko Tanaka, a rebellious seventeen-year-old girl who can see the dead after surviving a near-death experience.\n\nWhat begins as an attempt to understand their own existence slowly becomes something much bigger.\n\nA group of strangers, misfits and outcasts find themselves brought together by circumstances beyond their control. They have no idea what they're doing, no guarantee of safety, and certainly no shortage of problems.\n\nBut perhaps, for the first time, they have somewhere to belong.",
         "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
         "characters": [
           {
@@ -1130,7 +1130,48 @@
             "alt": "Aiko Tanaka"
           }
         ],
-        "gallery": [],
+        "gallery": [
+          {"src": "assets/gallery/1.jpg", "alt": "Bound, gallery image 1"},
+          {"src": "assets/gallery/2.jpg", "alt": "Bound, gallery image 2"},
+          {"src": "assets/gallery/3.jpg", "alt": "Bound, gallery image 3"},
+          {"src": "assets/gallery/4.jpg", "alt": "Bound, gallery image 4"},
+          {"src": "assets/gallery/5.jpg", "alt": "Bound, gallery image 5"},
+          {"src": "assets/gallery/6.jpg", "alt": "Bound, gallery image 6"},
+          {"src": "assets/gallery/7.jpg", "alt": "Bound, gallery image 7"},
+          {"src": "assets/gallery/8.jpg", "alt": "Bound, gallery image 8"},
+          {"src": "assets/gallery/9.jpg", "alt": "Bound, gallery image 9"},
+          {"src": "assets/gallery/10.jpg", "alt": "Bound, gallery image 10"},
+          {"src": "assets/gallery/11.jpg", "alt": "Bound, gallery image 11"},
+          {"src": "assets/gallery/12.jpg", "alt": "Bound, gallery image 12"},
+          {"src": "assets/gallery/13.jpg", "alt": "Bound, gallery image 13"},
+          {"src": "assets/gallery/14.jpg", "alt": "Bound, gallery image 14"},
+          {"src": "assets/gallery/15.jpg", "alt": "Bound, gallery image 15"},
+          {"src": "assets/gallery/16.jpg", "alt": "Bound, gallery image 16"},
+          {"src": "assets/gallery/17.jpg", "alt": "Bound, gallery image 17"},
+          {"src": "assets/gallery/18.jpg", "alt": "Bound, gallery image 18"},
+          {"src": "assets/gallery/19.jpg", "alt": "Bound, gallery image 19"},
+          {"src": "assets/gallery/20.jpg", "alt": "Bound, gallery image 20"},
+          {"src": "assets/gallery/21.jpg", "alt": "Bound, gallery image 21"},
+          {"src": "assets/gallery/22.jpg", "alt": "Bound, gallery image 22"},
+          {"src": "assets/gallery/23.jpg", "alt": "Bound, gallery image 23"},
+          {"src": "assets/gallery/24.jpg", "alt": "Bound, gallery image 24"},
+          {"src": "assets/gallery/25.jpg", "alt": "Bound, gallery image 25"},
+          {"src": "assets/gallery/26.jpg", "alt": "Bound, gallery image 26"},
+          {"src": "assets/gallery/27.jpg", "alt": "Bound, gallery image 27"},
+          {"src": "assets/gallery/28.jpg", "alt": "Bound, gallery image 28"},
+          {"src": "assets/gallery/29.jpg", "alt": "Bound, gallery image 29"},
+          {"src": "assets/gallery/30.jpg", "alt": "Bound, gallery image 30"},
+          {"src": "assets/gallery/31.jpg", "alt": "Bound, gallery image 31"},
+          {"src": "assets/gallery/32.jpg", "alt": "Bound, gallery image 32"},
+          {"src": "assets/gallery/33.jpg", "alt": "Bound, gallery image 33"},
+          {"src": "assets/gallery/34.jpg", "alt": "Bound, gallery image 34"},
+          {"src": "assets/gallery/35.jpg", "alt": "Bound, gallery image 35"},
+          {"src": "assets/gallery/36.jpg", "alt": "Bound, gallery image 36"},
+          {"src": "assets/gallery/37.jpg", "alt": "Bound, gallery image 37"},
+          {"src": "assets/gallery/38.jpg", "alt": "Bound, gallery image 38"},
+          {"src": "assets/gallery/39.jpg", "alt": "Bound, gallery image 39"},
+          {"src": "assets/gallery/40.jpg", "alt": "Bound, gallery image 40"}
+        ],
         "readLink": null
       }
     },
