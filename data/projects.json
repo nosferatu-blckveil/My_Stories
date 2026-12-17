@@ -1676,68 +1676,87 @@
       "title": "The Boat",
       "path": "stories/The_Boat/index.html",
       "cover": "stories/The_Boat/assets/gallery/cover.jpg",
-      "description": "Across uncertain waters, a voyage becomes a test of trust, courage, and what each traveler leaves behind.",
+      "description": "Eight teenagers are stranded after a catastrophic storm leaves their research vessel adrift in an ocean where the world appears to have vanished.",
       "category": "Adventure",
       "tags": [
         "voyage",
         "friendship",
-        "survival"
+        "survival",
+        "mystery",
+        "young-adult"
       ],
       "page": {
         "cover": "assets/gallery/cover.jpg",
-        "description": "Across uncertain waters, a voyage becomes a test of trust, courage, and what each traveler leaves behind.",
+        "description": "A group of eight students is selected to participate in an exclusive educational expedition aboard a large research vessel.\n\nIt's supposed to be an extraordinary opportunity: several weeks at sea, scientific activities, academic experiences and the chance to work alongside experienced professionals.\n\nThe students come from different backgrounds. Some are exceptionally intelligent, others are simply privileged enough to have secured a place. They have different personalities, ambitions, secrets and problems.\n\nThey don't know each other particularly well.\n\nAt first, everything feels like an ordinary school expedition.\n\nThere's excitement, parties, arguments, new friendships and romantic encounters.\n\nBut during their first night aboard the vessel, everything changes.\n\nAn unprecedented storm hits the ocean.\n\nThe captain orders all eight students below deck while he, the co-captain and the other adults remain above to protect the vessel.\n\nThe storm lasts for hours.\n\nWhen it finally passes, the students return to the deck and discover something horrifying.\n\nThe captain and co-captain have disappeared. The cook is dead. The nurse is severely injured and barely manages to apologize before dying.\n\nAnd there's something else.\n\n**There is no land anywhere.**\n\nThe world they knew has disappeared beneath an endless ocean.\n\nWith no adults, no communication, no immediate rescue and no understanding of what happened, eight teenagers must learn to operate the vessel and survive together.\n\nThey might be among the last surviving humans.\n\nAnd none of them is entirely who they appear to be.",
         "guide": "Characters",
         "characters": [
           {
             "href": "assets/characters/Diana_Ortiz/index.html",
             "label": "Diana Ortiz",
-            "image": "assets/characters/Diana_Ortiz/gallery/profilePicture.svg",
+            "image": "assets/characters/Diana_Ortiz/gallery/profilePicture.jpeg",
             "alt": "Diana Ortiz"
           },
           {
             "href": "assets/characters/Diego_Alvarez/index.html",
             "label": "Diego Álvarez",
-            "image": "assets/characters/Diego_Alvarez/gallery/profilePicture.svg",
+            "image": "assets/characters/Diego_Alvarez/gallery/profilePicture.png",
             "alt": "Diego Alvarez"
           },
           {
             "href": "assets/characters/Lucas_Andrade/index.html",
             "label": "Lucas Andrade",
-            "image": "assets/characters/Lucas_Andrade/gallery/profilePicture.svg",
+            "image": "assets/characters/Lucas_Andrade/gallery/profilePicture.png",
             "alt": "Lucas Andrade"
           },
           {
             "href": "assets/characters/Elena_Vargas/index.html",
             "label": "Elena Vargas",
-            "image": "assets/characters/Elena_Vargas/gallery/profilePicture.svg",
+            "image": "assets/characters/Elena_Vargas/gallery/profilePicture.jpeg",
             "alt": "Elena Vargas"
           },
           {
             "href": "assets/characters/Marco_Ruiz/index.html",
             "label": "Marco Ruiz",
-            "image": "assets/characters/Marco_Ruiz/gallery/profilePicture.svg",
+            "image": "assets/characters/Marco_Ruiz/gallery/profilePicture.jpeg",
             "alt": "Marco Ruiz"
           },
           {
             "href": "assets/characters/Camila_Duarte/index.html",
             "label": "Camila Duarte",
-            "image": "assets/characters/Camila_Duarte/gallery/profilePicture.svg",
+            "image": "assets/characters/Camila_Duarte/gallery/profilePicture.png",
             "alt": "Camila Duarte"
           },
           {
             "href": "assets/characters/Matteo_Silva/index.html",
             "label": "Matteo Silva",
-            "image": "assets/characters/Matteo_Silva/gallery/profilePicture.svg",
+            "image": "assets/characters/Matteo_Silva/gallery/profilePicture.jpeg",
             "alt": "Matteo Silva"
           },
           {
             "href": "assets/characters/Valeria_Cruz/index.html",
             "label": "Valeria Cruz",
-            "image": "assets/characters/Valeria_Cruz/gallery/profilePicture.svg",
+            "image": "assets/characters/Valeria_Cruz/gallery/profilePicture.png",
             "alt": "Valeria Cruz"
           }
         ],
-        "gallery": [],
+        "gallery": [
+          {"src": "assets/gallery/1.jpg", "alt": "The Boat, gallery image 1"},
+          {"src": "assets/gallery/2.jpg", "alt": "The Boat, gallery image 2"},
+          {"src": "assets/gallery/3.jpg", "alt": "The Boat, gallery image 3"},
+          {"src": "assets/gallery/4.jpg", "alt": "The Boat, gallery image 4"},
+          {"src": "assets/gallery/5.jpg", "alt": "The Boat, gallery image 5"},
+          {"src": "assets/gallery/6.jpg", "alt": "The Boat, gallery image 6"},
+          {"src": "assets/gallery/7.jpg", "alt": "The Boat, gallery image 7"},
+          {"src": "assets/gallery/8.jpg", "alt": "The Boat, gallery image 8"},
+          {"src": "assets/gallery/9.jpg", "alt": "The Boat, gallery image 9"},
+          {"src": "assets/gallery/10.jpg", "alt": "The Boat, gallery image 10"},
+          {"src": "assets/gallery/11.jpg", "alt": "The Boat, gallery image 11"},
+          {"src": "assets/gallery/12.jpg", "alt": "The Boat, gallery image 12"},
+          {"src": "assets/gallery/13.jpg", "alt": "The Boat, gallery image 13"},
+          {"src": "assets/gallery/14.jpg", "alt": "The Boat, gallery image 14"},
+          {"src": "assets/gallery/15.jpg", "alt": "The Boat, gallery image 15"},
+          {"src": "assets/gallery/16.jpg", "alt": "The Boat, gallery image 16"}
+        ],
         "readLink": null
       }
     },
