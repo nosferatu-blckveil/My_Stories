@@ -1107,19 +1107,27 @@
         "characters": [
           {
             "href": "assets/characters/James_Hale/index.html",
-            "label": "James Hale (Jamie)"
+            "label": "James Hale (Jamie)",
+            "image": "assets/characters/James_Hale/gallery/profilePicture.png",
+            "alt": "James Hale"
           },
           {
             "href": "assets/characters/Edmund_Charles_Whitmore/index.html",
-            "label": "Edmund Charles Whitmore (Eddie)"
+            "label": "Edmund Charles Whitmore (Eddie)",
+            "image": "assets/characters/Edmund_Charles_Whitmore/gallery/profilePicture.png",
+            "alt": "Edmund Charles Whitmore"
           },
           {
             "href": "assets/characters/Leonard_Crowhurst/index.html",
-            "label": "Dr. Leonard Crowhurst"
+            "label": "Dr. Leonard Crowhurst",
+            "image": "assets/characters/Leonard_Crowhurst/gallery/profilePicture.jpeg",
+            "alt": "Dr. Leonard Crowhurst"
           },
           {
             "href": "assets/characters/Aiko_Tanaka/index.html",
-            "label": "Aiko Tanaka"
+            "label": "Aiko Tanaka",
+            "image": "assets/characters/Aiko_Tanaka/gallery/profilePicture.png",
+            "alt": "Aiko Tanaka"
           }
         ],
         "gallery": [],
