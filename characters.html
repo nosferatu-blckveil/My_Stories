@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07120c" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Characters | My Stories</title>
+  </head>
+  <body>
+    <header class="header">
+      <p class="eyebrow">Across every world</p>
+      <h1>Characters</h1>
+      <p class="intro">Meet the characters from all of the stories.</p>
+    </header>
+
+    <nav class="page-navigation" aria-label="Page navigation">
+      <a href="index.html">Back to My Stories</a>
+    </nav>
+
+    <div class="results-info">
+      <p id="characterCount" class="result-count" aria-live="polite"></p>
+    </div>
+    <main id="charactersByStory" aria-label="Characters by story" aria-busy="true"></main>
+
+    <script src="js/characters.js" defer></script>
+    <script src="js/gallery-modal.js" defer></script>
+  </body>
+</html>

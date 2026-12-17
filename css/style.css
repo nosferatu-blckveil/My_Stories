@@ -1017,6 +1017,32 @@ body:has(.character-profile) {
   letter-spacing: 0.12em;
 }
 
+.site-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.site-navigation a,
+.page-navigation a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 8px 16px;
+  color: var(--text-main);
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.site-navigation a:hover,
+.page-navigation a:hover {
+  background: var(--accent);
+}
+
 .eyebrow,
 .intro {
   margin: 0;
@@ -1185,36 +1211,6 @@ kbd {
   padding-right: 32px;
 }
 
-.card-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 8px;
-}
-
-.category-badge,
-.tag-badge {
-  display: inline-flex;
-  align-items: center;
-  min-height: 26px;
-  padding: 3px 9px;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  font-size: 0.75rem;
-  line-height: 1.2;
-}
-
-.category-badge {
-  color: var(--text-main);
-  background: rgba(95, 143, 105, 0.32);
-  font-weight: 700;
-}
-
-.tag-badge {
-  color: var(--text-muted);
-  background: rgba(255, 255, 255, 0.04);
-}
-
 .favorite-toggle {
   position: absolute;
   z-index: 4;
@@ -1326,6 +1322,82 @@ dialog.gallery-modal-overlay::backdrop {
 .gallery-modal-nav:disabled {
   opacity: 0.45;
   cursor: not-allowed;
+}
+
+.page-navigation {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 28px;
+}
+
+.gallery-image-item {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.gallery-image-item > img {
+  width: 100%;
+}
+
+.gallery-download-button {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 2;
+  padding: 7px 12px;
+  color: var(--text-main);
+  background: rgba(7, 18, 12, 0.92);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.gallery-download-button:hover {
+  background: var(--accent);
+}
+
+.character-gallery .character-card {
+  min-width: 0;
+  padding: 12px;
+  background: rgba(16, 36, 26, 0.78);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.character-card .gallery-image-item img {
+  height: 220px;
+  border-radius: 10px;
+}
+
+.character-card-name {
+  display: block;
+  margin-top: 10px;
+  font-weight: 700;
+}
+
+.character-card-story {
+  margin: 2px 0 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.character-placeholder {
+  display: grid;
+  height: 220px;
+  place-items: center;
+  color: var(--text-muted);
+  background: var(--bg-soft);
+  border-radius: 10px;
+}
+
+.page-message {
+  grid-column: 1 / -1;
+  color: var(--text-muted);
+  text-align: center;
 }
 
 @media (max-width: 600px) {

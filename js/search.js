@@ -1,7 +1,5 @@
 document.addEventListener('DOMContentLoaded', async () => {
   const searchInput = document.getElementById('searchInput');
-  const categoryFilter = document.getElementById('categoryFilter');
-  const tagFilter = document.getElementById('tagFilter');
   const sortSelect = document.getElementById('sortSelect');
   const favoritesOnly = document.getElementById('favoritesOnly');
   const storiesGrid = document.getElementById('storiesGrid');
@@ -42,28 +40,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     statusMessage.textContent = 'Favorites are available for this visit but could not be loaded from this browser.';
   }
 
-  const categories = [...new Set(projects.map(project => project.category).filter(Boolean))]
-    .sort((a, b) => a.localeCompare(b));
-  const tags = [...new Set(projects.flatMap(project => project.tags || []))]
-    .sort((a, b) => a.localeCompare(b));
-
-  categories.forEach(category => {
-    categoryFilter.add(new Option(category, category));
-  });
-  tags.forEach(tag => {
-    tagFilter.add(new Option(formatLabel(tag), tag));
-  });
-
-  function formatLabel(value) {
-    return value.replace(/-/g, ' ').replace(/\b\w/g, letter => letter.toUpperCase());
-  }
-
   function getFiltersFromUrl() {
     const params = new URLSearchParams(window.location.search);
     return {
       query: params.get('q') || '',
-      category: params.get('category') || '',
-      tag: params.get('tag') || '',
       sort: params.get('sort') || 'featured',
       favoritesOnly: params.get('favorites') === '1',
     };
@@ -71,9 +51,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function applyFiltersToControls(filters) {
     searchInput.value = filters.query;
-    categoryFilter.value = categories.includes(filters.category) ? filters.category : '';
-    tagFilter.value = tags.includes(filters.tag) ? filters.tag : '';
-    sortSelect.value = ['featured', 'title-asc', 'title-desc', 'category'].includes(filters.sort)
+    sortSelect.value = ['featured', 'title-asc', 'title-desc'].includes(filters.sort)
       ? filters.sort
       : 'featured';
     favoritesOnly.checked = filters.favoritesOnly;
@@ -81,10 +59,10 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function saveFiltersToUrl(filters) {
     const params = new URLSearchParams(window.location.search);
+    params.delete('category');
+    params.delete('tag');
     const values = {
       q: filters.query.trim(),
-      category: filters.category,
-      tag: filters.tag,
       sort: filters.sort === 'featured' ? '' : filters.sort,
       favorites: filters.favoritesOnly ? '1' : '',
     };
@@ -105,8 +83,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   function getCurrentFilters() {
     return {
       query: searchInput.value,
-      category: categoryFilter.value,
-      tag: tagFilter.value,
       sort: sortSelect.value,
       favoritesOnly: favoritesOnly.checked,
     };
@@ -140,20 +116,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     description.textContent = project.description;
     content.appendChild(description);
 
-    const metadata = document.createElement('div');
-    metadata.className = 'card-meta';
-    const category = document.createElement('span');
-    category.className = 'category-badge';
-    category.textContent = project.category || 'Other';
-    metadata.appendChild(category);
-
-    (project.tags || []).forEach(tag => {
-      const badge = document.createElement('span');
-      badge.className = 'tag-badge';
-      badge.textContent = formatLabel(tag);
-      metadata.appendChild(badge);
-    });
-    content.appendChild(metadata);
     link.appendChild(content);
     card.appendChild(link);
 
@@ -184,13 +146,9 @@ document.addEventListener('DOMContentLoaded', async () => {
       const searchableText = [
         project.title,
         project.description,
-        project.category,
-        ...(project.tags || []),
       ].join(' ').toLocaleLowerCase();
 
       return (!query || searchableText.includes(query))
-        && (!filters.category || project.category === filters.category)
-        && (!filters.tag || (project.tags || []).includes(filters.tag))
         && (!filters.favoritesOnly || favorites.has(project.id));
     });
 
@@ -198,9 +156,6 @@ document.addEventListener('DOMContentLoaded', async () => {
       visibleProjects = visibleProjects.slice().sort((a, b) => a.title.localeCompare(b.title));
     } else if (filters.sort === 'title-desc') {
       visibleProjects = visibleProjects.slice().sort((a, b) => b.title.localeCompare(a.title));
-    } else if (filters.sort === 'category') {
-      visibleProjects = visibleProjects.slice().sort((a, b) =>
-        a.category.localeCompare(b.category) || a.title.localeCompare(b.title));
     }
 
     const fragment = document.createDocumentFragment();
@@ -218,7 +173,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   renderProjects(getCurrentFilters());
 
   searchInput.addEventListener('input', () => renderProjects(getCurrentFilters()));
-  [categoryFilter, tagFilter, sortSelect, favoritesOnly].forEach(control => {
+  [sortSelect, favoritesOnly].forEach(control => {
     control.addEventListener('change', () => renderProjects(getCurrentFilters()));
   });
 

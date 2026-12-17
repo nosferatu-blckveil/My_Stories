@@ -6,9 +6,10 @@ My Stories is a personal creative portfolio: a welcoming place to explore a grow
 
 ## ✨ A little about the experience
 
-- **Search, filter, and sort** the collection by category or tag.
+- **Search and sort** the collection by project title or description.
 - **Save favorites** in your browser and filter down to them.
-- **Share a filtered view** with a link that keeps your current search and filters.
+- **Browse a standalone random-photo gallery** and a directory of characters from every story.
+- **Download gallery and character images** directly from their pages.
 - **Browse project pages and galleries** with keyboard-friendly controls.
 - **Responsive and lightweight:** built with HTML, CSS, and vanilla JavaScript, with no framework or package installation required.
 
@@ -28,11 +29,17 @@ Then visit [http://localhost:8000](http://localhost:8000).
 .
 ├── index.html                 # Searchable collection home page
 ├── data/
-│   └── projects.json          # Collection and project-page content
+│   ├── projects.json          # Collection and project-page content
+│   └── random-gallery.json    # Images shown in the standalone random gallery
+├── gallery/                   # Place standalone random-gallery images here
+├── gallery.html               # Standalone gallery page
+├── characters.html            # All characters, grouped by story
 ├── css/
 │   └── style.css              # Shared visual styles
 ├── js/
-│   ├── search.js              # Search, filters, sorting, and favorites
+│   ├── search.js              # Search, sorting, and favorites
+│   ├── characters.js          # All-story character directory
+│   ├── standalone-gallery.js  # Standalone gallery renderer
 │   ├── project-page.js        # Shared project-page template
 │   └── gallery-modal.js       # Shared gallery viewer behavior
 ├── scripts/
@@ -45,9 +52,11 @@ Each project keeps its media and related pages together. Its small `index.html` 
 ## 🛠️ Updating the collection
 
 1. Add the project assets and any supporting pages under `stories/<project>/`.
-2. Add or update its entry in `data/projects.json`. The `category` and `tags` fields power the collection filters; `page` holds the cover, description, characters, gallery image paths and alt text, and optional reading link.
+2. Add or update its entry in `data/projects.json`. The `page` object holds the cover, description, characters, gallery image paths and alt text, and optional reading link. Characters listed there appear automatically on `characters.html`.
 3. Add a small `index.html` entry point with the project ID in `data-project-id` and load `js/project-page.js` and `js/gallery-modal.js`.
-4. Run the local server and check the collection filters, page links, and gallery.
+4. Run the local server and check search, favorites, page links, and galleries.
+
+To add a photo to the standalone gallery, copy it into `gallery/` and add an entry to `data/random-gallery.json`, for example: `{ "src": "gallery/photo.jpg", "alt": "A short image description" }`.
 
 ## 🌱 Built with
 

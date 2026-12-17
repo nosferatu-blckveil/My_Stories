@@ -1,5 +1,26 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const gallerySelector = '.story-gallery, .character-gallery';
+  const gallerySelector = '.story-gallery, .character-gallery, .character-profile';
+
+  function addDownloadControl(image) {
+    let wrapper = image.closest('.gallery-image-item');
+    if (!wrapper) {
+      wrapper = document.createElement('div');
+      wrapper.className = 'gallery-image-item';
+      image.before(wrapper);
+      wrapper.appendChild(image);
+    }
+
+    if (wrapper.querySelector('.gallery-download-button')) return;
+
+    const download = document.createElement('a');
+    download.className = 'gallery-download-button';
+    download.href = image.src;
+    download.download = decodeURIComponent(new URL(image.src).pathname.split('/').pop());
+    download.textContent = 'Download';
+    download.setAttribute('aria-label', `Download ${image.alt || 'image'}`);
+    download.addEventListener('click', event => event.stopPropagation());
+    wrapper.appendChild(download);
+  }
 
   function openGallery(images, index, trigger) {
     const dialog = document.createElement('dialog');
@@ -87,6 +108,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll(gallerySelector).forEach(gallery => {
       const images = Array.from(gallery.querySelectorAll('img')).map((image, index) => {
         if (!image.alt.trim()) image.alt = `Gallery image ${index + 1}`;
+        addDownloadControl(image);
         image.setAttribute('role', 'button');
         image.setAttribute('tabindex', '0');
         image.setAttribute('aria-haspopup', 'dialog');
