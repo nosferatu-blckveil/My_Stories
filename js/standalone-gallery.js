@@ -13,7 +13,13 @@ document.addEventListener('DOMContentLoaded', async () => {
       throw new Error('The random gallery data does not contain an images array.');
     }
 
-    data.images.forEach((entry, index) => {
+    const images = data.images.slice();
+    for (let index = images.length - 1; index > 0; index -= 1) {
+      const swapIndex = Math.floor(Math.random() * (index + 1));
+      [images[index], images[swapIndex]] = [images[swapIndex], images[index]];
+    }
+
+    images.forEach((entry, index) => {
       if (!entry || typeof entry.src !== 'string' || !entry.src.trim()) {
         throw new Error(`Random gallery image ${index + 1} needs a source path.`);
       }

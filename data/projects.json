@@ -375,15 +375,16 @@
       "title": "Supernatural",
       "path": "stories/Supernatural/index.html",
       "cover": "stories/Supernatural/assets/gallery/cover.jpg",
-      "description": "A story about the supernatural mysteries hidden in plain sight.",
+      "description": "Sam and Dean Winchester have spent their lives hunting the darkness. When they meet Annabeth, a frightened girl whose parents made a demonic pact, they discover she is the Antichrist—and that Heaven and Hell both want to control her. To the Winchesters, though, she is a child who needs a family. As Annie grows up with Dean, Sam, and Bobby, grief, betrayal, and the approaching Apocalypse test the bonds they have built. When the final choice comes, Dean must decide whether to save the world or protect the daughter he has already lost once.",
       "category": "Supernatural",
       "tags": [
         "mystery"
       ],
       "page": {
         "cover": "assets/gallery/cover.jpg",
-        "description": "A story about the supernatural mysteries hidden in plain sight.",
-        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "descriptionTitle": "Read the story overview",
+        "description": "The world is full of things people don't believe in. Demons, angels, monsters, ghosts, and things that are better left undiscovered. Sam and Dean Winchester have spent most of their lives hunting these creatures, following their father's footsteps and trying to understand the darkness that surrounds their family.\n\nBut everything changes when they meet Annabeth.\n\nAnnie is a quiet, intelligent, and unusually kind girl who lives with her deeply religious parents. Raised in a strict Catholic household, she's homeschooled, rarely allowed to leave the house, and has spent most of her childhood being controlled and mistreated by the very people who are supposed to love her. What she doesn't know is that her parents made a secret pact with a demon, and that her existence is connected to something far greater and more dangerous than she could ever imagine.\n\nWhen a medium warns Sam and Dean that something horrible is about to happen, they begin investigating the strange events surrounding a small town. Their search eventually leads them to Annie. At first, there's nothing particularly unusual about her, except for a few bruises, an unsettling fear of raised voices, and the strange feeling that something isn't quite right.\n\nThen the prophecy comes true.\n\nOne night, Annie's parents attempt to kill her. Terrified, she releases an enormous wave of supernatural energy, sending them flying and accidentally starting a fire that consumes their home. When Sam and Dean arrive, they find a young girl standing outside the burning house, covered in blood and completely terrified.\n\nAnd that's when they discover what she really is.\n\nAnnie is the Antichrist.\n\nDemons want to capture her and use her extraordinary powers to bring Lucifer back. Angels believe she must be eliminated before she can become a threat to Heaven and the world. To both sides, Annie is a weapon, a prophecy, and a potential catastrophe.\n\nBut to Sam and Dean, she's just a little girl who needs somewhere safe to go.\n\nInitially, Annie stays with Bobby Singer, who reluctantly takes her under his roof. However, when his home is attacked by supernatural forces, the Winchesters have no choice but to take her along on their hunts. What begins as an unwanted responsibility slowly becomes something neither brother expected: a family.\n\nDean, who has spent most of his life protecting Sam, finds himself becoming a father figure to Annie. He's gruff, stubborn, and often struggles to express affection, but his protectiveness grows into something unconditional. Sam becomes her older brother, offering patience, understanding, and reassurance whenever she struggles with her identity and powers. And Bobby becomes the grumpy grandfather she never had.\n\nAs the years pass, Annie grows up surrounded by motel rooms, the Impala, dangerous hunts, terrible monsters, ridiculous arguments, and people who love her more than she could have imagined.\n\nBut being the Antichrist means that safety is never guaranteed.\n\nHer childhood is marked by loss, betrayal, and the constant struggle to understand what she is. When she dies at thirteen, Dean's guilt destroys him, driving him away from hunting and even separating him from Sam. Eventually, however, he finds a way to reach Annie and bring her back, telling her that his final words to her were never what he truly believed.\n\nAs Annie approaches adulthood, the supernatural world becomes increasingly dangerous. Lucifer eventually returns, and an encounter with him triggers one of the most devastating manifestations of Annie's powers, sending numerous supernatural beings into Purgatory. There, she meets Evelyn, a mysterious demon who initially worked for Lucifer and wanted Annie dead. Their relationship begins with distrust and eventually develops into an unlikely friendship, betrayal, redemption, and a slow-burning romance.\n\nMeanwhile, Castiel struggles with his loyalty to Heaven as he grows increasingly attached to the girl he's supposed to destroy. Crowley develops his own complicated interest in the Winchesters and their unusual family, while the conflict between Heaven and Hell continues to escalate.\n\nAnd eventually, the Apocalypse arrives.\n\nWhen Dean is faced with an impossible choice between sacrificing Annie to save the world or protecting the girl he has already lost once, he doesn't hesitate.\n\nHe chooses his daughter.\n\nBecause Heaven might see a monster, Hell might see a weapon, and the world might see the Antichrist. But Dean Winchester sees his daughter. And that's the one thing he will never compromise on.",
+        "guide": "The Winchesters' found family",
         "characters": [
           {
             "href": "assets/characters/Annabeth_Whitaker/index.html",
@@ -428,7 +429,36 @@
             "alt": "Crowley"
           }
         ],
-        "gallery": [],
+        "gallery": [
+          { "src": "assets/gallery/18.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/4.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/25.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/1.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/12.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/7.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/21.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/6.png", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/14.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/3.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/27.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/10.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/22.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/5.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/16.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/9.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/24.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/2.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/19.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/11.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/28.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/8.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/15.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/23.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/13.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/17.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/20.jpg", "alt": "Supernatural story gallery photo" },
+          { "src": "assets/gallery/26.jpg", "alt": "Supernatural story gallery photo" }
+        ],
         "readLink": {
           "href": "scenes.html",
           "label": "Read scenes"
@@ -1060,36 +1090,6 @@
       }
     },
     {
-      "id": "ASTER",
-      "title": "ASTER",
-      "path": "stories/ASTER/index.html",
-      "cover": "stories/ASTER/assets/gallery/cover.jpg",
-      "description": "Two boys with extraordinary powers, trapped in a world of secrets and danger.",
-      "category": "Fantasy",
-      "tags": [
-        "powers",
-        "secrets",
-        "danger"
-      ],
-      "page": {
-        "cover": "assets/gallery/cover.jpg",
-        "description": "Two boys with extraordinary powers, trapped in a world of secrets and danger.",
-        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
-        "characters": [
-          {
-            "href": "assets/characters/Apollo/index.html",
-            "label": "Apollo"
-          },
-          {
-            "href": "assets/characters/Ares/index.html",
-            "label": "Ares"
-          }
-        ],
-        "gallery": [],
-        "readLink": null
-      }
-    },
-    {
       "id": "Bound",
       "title": "Bound",
       "path": "stories/Bound/index.html",
@@ -1614,7 +1614,7 @@
       "id": "The_Vanguard_Academy",
       "title": "The Vanguard Academy",
       "path": "stories/The_Vanguard_Academy/index.html",
-      "cover": "stories/The_Vanguard_Academy/assets/gallery/cover.jpg",
+      "cover": "stories/The_Vanguard_Academy/assets/gallery/Cover.jpg",
       "description": "A new generation discovers power, ambition, and the bonds that could reshape the Vanguard Academy.",
       "category": "Fantasy",
       "tags": [
@@ -1623,7 +1623,7 @@
         "friendship"
       ],
       "page": {
-        "cover": "assets/gallery/cover.jpg",
+        "cover": "assets/gallery/Cover.jpg",
         "description": "A new generation discovers power, ambition, and the bonds that could reshape the Vanguard Academy.",
         "guide": "Characters",
         "characters": [

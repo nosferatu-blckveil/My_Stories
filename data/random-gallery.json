@@ -1,3 +1,35 @@
 {
-  "images": []
+  "images": [
+    { "src": "gallery/1.png", "alt": "Random gallery image" },
+    { "src": "gallery/2.png", "alt": "Random gallery image" },
+    { "src": "gallery/3.png", "alt": "Random gallery image" },
+    { "src": "gallery/4.png", "alt": "Random gallery image" },
+    { "src": "gallery/5.png", "alt": "Random gallery image" },
+    { "src": "gallery/6.png", "alt": "Random gallery image" },
+    { "src": "gallery/7.png", "alt": "Random gallery image" },
+    { "src": "gallery/8.png", "alt": "Random gallery image" },
+    { "src": "gallery/9.png", "alt": "Random gallery image" },
+    { "src": "gallery/10.png", "alt": "Random gallery image" },
+    { "src": "gallery/11.png", "alt": "Random gallery image" },
+    { "src": "gallery/12.jpeg", "alt": "Random gallery image" },
+    { "src": "gallery/13.webp", "alt": "Random gallery image" },
+    { "src": "gallery/14.webp", "alt": "Random gallery image" },
+    { "src": "gallery/15.png", "alt": "Random gallery image" },
+    { "src": "gallery/16.png", "alt": "Random gallery image" },
+    { "src": "gallery/17.png", "alt": "Random gallery image" },
+    { "src": "gallery/18.png", "alt": "Random gallery image" },
+    { "src": "gallery/19.png", "alt": "Random gallery image" },
+    { "src": "gallery/20.png", "alt": "Random gallery image" },
+    { "src": "gallery/21.png", "alt": "Random gallery image" },
+    { "src": "gallery/22.png", "alt": "Random gallery image" },
+    { "src": "gallery/23.png", "alt": "Random gallery image" },
+    { "src": "gallery/24.png", "alt": "Random gallery image" },
+    { "src": "gallery/25.png", "alt": "Random gallery image" },
+    { "src": "gallery/26.png", "alt": "Random gallery image" },
+    { "src": "gallery/27.png", "alt": "Random gallery image" },
+    { "src": "gallery/28.png", "alt": "Random gallery image" },
+    { "src": "gallery/29.jpeg", "alt": "Random gallery image" },
+    { "src": "gallery/30.png", "alt": "Random gallery image" },
+    { "src": "gallery/31.png", "alt": "Random gallery image" }
+  ]
 }

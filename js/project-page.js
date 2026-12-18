@@ -55,8 +55,20 @@ function renderProject(container, project) {
 
     const summary = document.createElement('summary');
     summary.className = 'story-scripture';
-    summary.textContent = project.page.description;
+    summary.textContent = project.page.descriptionTitle || project.page.description;
     description.appendChild(summary);
+
+    if (project.page.descriptionTitle) {
+      const content = document.createElement('div');
+      content.className = 'story-description-content';
+      project.page.description.split(/\n{2,}/).filter(paragraph => paragraph.trim()).forEach(paragraph => {
+        const text = document.createElement('p');
+        text.textContent = paragraph.trim();
+        content.appendChild(text);
+      });
+      description.appendChild(content);
+    }
+
     main.appendChild(description);
   }
 
@@ -111,7 +123,7 @@ function renderProject(container, project) {
   container.appendChild(layout);
 
   const description = layout.querySelector('.story-description');
-  if (description) {
+  if (description && !project.page.descriptionTitle) {
     const summary = description.querySelector('summary');
     description.open = true;
     const expandedHeight = summary.getBoundingClientRect().height;
@@ -131,7 +143,13 @@ function renderProject(container, project) {
     gallery.className = 'story-gallery';
     gallery.setAttribute('aria-label', `${project.title} image gallery`);
 
-    project.page.gallery.forEach((entry, index) => {
+    const galleryEntries = project.page.gallery.slice();
+    for (let index = galleryEntries.length - 1; index > 0; index -= 1) {
+      const swapIndex = Math.floor(Math.random() * (index + 1));
+      [galleryEntries[index], galleryEntries[swapIndex]] = [galleryEntries[swapIndex], galleryEntries[index]];
+    }
+
+    galleryEntries.forEach((entry, index) => {
       const source = typeof entry === 'string' ? entry : entry.src;
       if (!source) return;
 
