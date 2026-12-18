@@ -1344,7 +1344,7 @@
       "title": "Starfall",
       "path": "stories/Starfall/index.html",
       "cover": "stories/Starfall/assets/gallery/cover.jpg",
-      "description": "The daughter of Doctor Strange and America Chavez discovers her own cosmic destiny.",
+      "description": "When America Chavez opens a portal to the Void, Iris Strange returns to a universe that has forgotten her. Together, they travel the multiverse, unaware that Iris may be its greatest threat.",
       "category": "Fantasy",
       "tags": [
         "cosmic",
@@ -1352,8 +1352,8 @@
       ],
       "page": {
         "cover": "assets/gallery/cover.jpg",
-        "description": "The daughter of Doctor Strange and America Chavez discovers her own cosmic destiny.",
-        "guide": "Notes, narration, quick thoughts, emotional guide. This space is\n          allowed to be messy.",
+        "description": "The multiverse is an endless collection of realities, each containing countless possibilities, alternate lives, and versions of the same people. But there are exceptions. America Chavez and Iris Strange are two of them: two girls who exist only once, with no alternate versions anywhere in existence.\n\nFive years ago, seventeen-year-old Iris Strange disappeared through a mysterious portal during an attack on New York. Her father, Doctor Stephen Strange, searched desperately for a way to bring her back. But his desperation eventually led him somewhere dangerous. After exhausting every possibility, he turned to forbidden magic and made a terrible decision: he erased Iris from the memories of everyone who had ever known her, including himself.\n\nIn the present, Stephen has become Doctor Strange, living in a world that no longer remembers the daughter he once loved. When he meets America Chavez, a seventeen-year-old girl capable of creating portals between universes, the two become involved in a conflict that eventually leads America to open a portal to an unknown place.\n\nAnd out comes Iris.\n\nBut Iris is not the girl who disappeared five years ago. She has spent what feels like an eternity trapped in the Void, a place beyond the boundaries of reality where time does not exist. There, she endured years of torment at the hands of a mysterious creature.\n\nBetrayed by her father and with nowhere left to belong, Iris leaves her universe alongside America. Together, they travel through the multiverse, encountering strange realities, saving lives, and sometimes taking them. They become each other's only constant in an existence where neither of them has another version of herself.\n\nBut their friendship is built on a secret.\n\nAmerica is eventually summoned by the mysterious Guardians of the Multiverse, who reveal that Iris is not simply a girl with dangerous powers. She is an anomaly, something that should never have existed. America, on the other hand, is the multiverse's instrument of balance. Her existence has a purpose, and that purpose is to prevent the destruction of reality.\n\nThe Guardians show America a future in which Iris becomes the end of countless universes. They give her an impossible choice: kill Iris before she becomes that threat.\n\nAmerica agrees, but secretly attempts to save her friend. She travels into the past and opens the portal that originally swallowed Iris, sending her into the Void rather than directly into a universe where she would die. America believes that, by doing so, she can give Iris another chance.\n\nBut the past refuses to change.\n\nIris still suffers. America still returns to the same present. And the creature that tormented Iris was never an independent being.\n\nIt was Iris herself.\n\nAs the truth slowly emerges, Iris discovers that she was never entirely human. She is the multiverse's final creation: a living weapon, an embodiment of the inevitable end that awaits everything that exists. The darkness, the creature, the suffering — all of it was part of her own nature, buried beneath the identity of a girl who once had a father, a home, and a life.\n\nAnd when Iris finally understands what she is, she stops fighting it.\n\nThe girl who once wanted to be saved becomes the force capable of ending everything.",
+        "guide": "",
         "characters": [
           {
             "href": "assets/characters/Iris_Strange/index.html",
@@ -1374,7 +1374,56 @@
             "alt": "Stephen Strange"
           }
         ],
-        "gallery": [],
+        "gallery": [
+          {
+            "src": "assets/gallery/1.png",
+            "alt": "Starfall gallery image 1"
+          },
+          {
+            "src": "assets/gallery/2.png",
+            "alt": "Starfall gallery image 2"
+          },
+          {
+            "src": "assets/gallery/3.png",
+            "alt": "Starfall gallery image 3"
+          },
+          {
+            "src": "assets/gallery/4.png",
+            "alt": "Starfall gallery image 4"
+          },
+          {
+            "src": "assets/gallery/5.jpg",
+            "alt": "Starfall gallery image 5"
+          },
+          {
+            "src": "assets/gallery/6.jpg",
+            "alt": "Starfall gallery image 6"
+          },
+          {
+            "src": "assets/gallery/7.jpg",
+            "alt": "Starfall gallery image 7"
+          },
+          {
+            "src": "assets/gallery/8.jpg",
+            "alt": "Starfall gallery image 8"
+          },
+          {
+            "src": "assets/gallery/9.jpg",
+            "alt": "Starfall gallery image 9"
+          },
+          {
+            "src": "assets/gallery/10.jpg",
+            "alt": "Starfall gallery image 10"
+          },
+          {
+            "src": "assets/gallery/11.jpg",
+            "alt": "Starfall gallery image 11"
+          },
+          {
+            "src": "assets/gallery/12.jpg",
+            "alt": "Starfall gallery image 12"
+          }
+        ],
         "readLink": null
       }
     },
