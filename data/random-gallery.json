@@ -127,6 +127,10 @@
     {
       "src": "gallery/32.png",
       "alt": "Random gallery image"
+    },
+    {
+      "src": "gallery/33.png",
+      "alt": "Random gallery image"
     }
   ]
 }
