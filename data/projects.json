@@ -1390,6 +1390,14 @@
           {
             "src": "assets/gallery/40.jpg",
             "alt": "Bound, gallery image 40"
+          },
+          {
+            "src": "assets/gallery/41.png",
+            "alt": "Bound, gallery image 41"
+          },
+          {
+            "src": "assets/gallery/42.png",
+            "alt": "Bound, gallery image 42"
           }
         ],
         "readLink": null
