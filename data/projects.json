@@ -543,19 +543,19 @@
             "alt": "Supernatural story gallery photo"
           },
           {
-            "src": "assets/gallery/29.jpg",
+            "src": "assets/gallery/29.png",
             "alt": "Supernatural story gallery photo"
           },
           {
-            "src": "assets/gallery/30.jpg",
+            "src": "assets/gallery/30.png",
             "alt": "Supernatural story gallery photo"
           },
           {
-            "src": "assets/gallery/31.jpg",
+            "src": "assets/gallery/31.png",
             "alt": "Supernatural story gallery photo"
           },
           {
-            "src": "assets/gallery/32.jpg",
+            "src": "assets/gallery/32.png",
             "alt": "Supernatural story gallery photo"
           }
         ],
@@ -1578,7 +1578,7 @@
           {
             "href": "assets/characters/Iris_Strange/index.html",
             "label": "Iris Strange",
-            "image": "assets/characters/Iris_Strange/gallery/profilePicture.jpg",
+            "image": "assets/characters/Iris_Strange/gallery/profilePicture.png",
             "alt": "Iris Strange"
           },
           {
@@ -1644,24 +1644,36 @@
             "alt": "Starfall gallery image 12"
           },
           {
-            "src": "assets/gallery/13.jpg",
+            "src": "assets/gallery/13.png",
             "alt": "Starfall gallery image 13"
           },
           {
-            "src": "assets/gallery/14.jpg",
+            "src": "assets/gallery/14.png",
             "alt": "Starfall gallery image 14"
           },
           {
-            "src": "assets/gallery/15.jpg",
+            "src": "assets/gallery/15.png",
             "alt": "Starfall gallery image 15"
           },
           {
-            "src": "assets/gallery/16.jpg",
+            "src": "assets/gallery/16.png",
             "alt": "Starfall gallery image 16"
           },
           {
-            "src": "assets/gallery/17.jpg",
+            "src": "assets/gallery/17.png",
             "alt": "Starfall gallery image 17"
+          },
+          {
+            "src": "assets/gallery/18.png",
+            "alt": "Starfall gallery image 18"
+          },
+          {
+            "src": "assets/gallery/19.png",
+            "alt": "Starfall gallery image 19"
+          },
+          {
+            "src": "assets/gallery/20.png",
+            "alt": "Starfall gallery image 20"
           }
         ],
         "readLink": null
